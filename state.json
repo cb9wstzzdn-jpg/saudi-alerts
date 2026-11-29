@@ -1,42 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-11-28 21:05:20",
-   "id": "79bcfe86-f93b-4780-9ecc-c2508bdfad07",
-   "lat": 26.8,
-   "lng": 56,
-   "location_name": "Qeshm Island, Iran",
-   "severity": 2,
-   "title": "Air Defenses Activated on Iran's Qeshm Island"
-  },
-  {
-   "_cc": "KW",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-11-28 21:37:35",
-   "id": "c45508e0-f06a-4c86-813d-ea5ff5de6f62",
-   "lat": 29.03,
-   "lng": 48.16,
-   "location_name": "Port Shuaiba, Kuwait",
-   "severity": 2,
-   "title": "SpaceX Adds Starlink Identity Checks After Kuwait Strike"
-  },
-  {
-   "_cc": "KW",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-11-28 21:38:23",
-   "id": "20ffe829-ef73-4657-9599-3f45e65f8e27",
-   "lat": 29.03,
-   "lng": 48.16,
-   "location_name": "Port Shuaiba, Kuwait",
-   "severity": 2,
-   "title": "CENTCOM Silent on Starlink Use in Kuwait Drone Strike"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -213,6 +176,10 @@
   "1a19f5c4-135d-4f93-b494-7ff4c561f19c": {
    "sev": 3,
    "t": "2026-11-21T11:44:24Z"
+  },
+  "1aadb15b-267b-44f9-9755-fe7bf635157c": {
+   "sev": 2,
+   "t": "2026-11-29T07:07:43Z"
   },
   "1b94724e-48c1-4f26-af22-20ece8aeb5be": {
    "sev": 3,
@@ -422,10 +389,6 @@
    "sev": 3,
    "t": "2026-11-26T01:08:26Z"
   },
-  "378113b9-70d6-4b82-9bad-89e416493d78": {
-   "sev": 3,
-   "t": "2026-11-15T07:06:33Z"
-  },
   "385ab2a6-57d7-430a-8a61-9222ec1559c1": {
    "sev": 2,
    "t": "2026-11-27T19:53:34Z"
@@ -513,6 +476,10 @@
   "4333b295-3f29-4317-b358-903241f6d16e": {
    "sev": 3,
    "t": "2026-11-22T03:25:26Z"
+  },
+  "4348f104-9c0b-44cd-9a06-697696f07c1d": {
+   "sev": 3,
+   "t": "2026-11-29T07:07:43Z"
   },
   "434aafa6-db58-448f-abb6-6b478be3e8c2": {
    "sev": 3,
@@ -938,6 +905,10 @@
    "sev": 3,
    "t": "2026-11-23T19:24:30Z"
   },
+  "80c36411-1aec-41fd-af2d-bada522e2a9f": {
+   "sev": 3,
+   "t": "2026-11-29T07:07:43Z"
+  },
   "80d7f4dc-6ead-4f4a-9386-19dc592985a5": {
    "sev": 2,
    "t": "2026-11-20T16:29:01Z"
@@ -1094,6 +1065,10 @@
    "sev": 3,
    "t": "2026-11-21T23:28:30Z"
   },
+  "99393715-b0ea-4370-81c2-2ab1909777a6": {
+   "sev": 2,
+   "t": "2026-11-29T07:07:43Z"
+  },
   "99827031-ec8c-46f7-8f80-96184461e26b": {
    "sev": 2,
    "t": "2026-11-18T12:59:29Z"
@@ -1193,6 +1168,10 @@
   "a6f8830e-9e70-4a71-91fe-63b28f076d32": {
    "sev": 3,
    "t": "2026-11-25T17:32:42Z"
+  },
+  "a7a709ce-d33d-42c7-a7ec-045a348eeb45": {
+   "sev": 2,
+   "t": "2026-11-29T07:07:43Z"
   },
   "a82a23b8-7c7e-455b-bef5-9ec6efd24504": {
    "sev": 3,
@@ -1546,10 +1525,6 @@
    "sev": 2,
    "t": "2026-11-18T12:59:29Z"
   },
-  "d9411969-4c19-427a-a6de-cf7394a57923": {
-   "sev": 3,
-   "t": "2026-11-15T07:06:33Z"
-  },
   "dab77f9f-230a-451f-baf5-735735037c4f": {
    "sev": 1,
    "t": "2026-11-26T11:27:15Z"
@@ -1637,10 +1612,6 @@
   "e69468fd-7c10-4835-afc7-763a903e1e8b": {
    "sev": 2,
    "t": "2026-11-22T18:53:55Z"
-  },
-  "e6df8307-77c9-44fa-ae20-81cad76d4df5": {
-   "sev": 2,
-   "t": "2026-11-15T07:06:33Z"
   },
   "e6f5d728-a50d-46de-bdb4-fa02422d6ced": {
    "sev": 2,
@@ -1798,8 +1769,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-11-29",
- "last_digest_slot": "2026-11-28T19",
- "last_run": "2026-11-29T01:26:33Z",
+ "last_digest_slot": "2026-11-29T03",
+ "last_run": "2026-11-29T07:07:43Z",
  "scope_version": 3,
  "version": 2
 }
