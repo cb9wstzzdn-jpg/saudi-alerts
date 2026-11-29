@@ -1,5 +1,54 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 45,
+   "created_at": "2026-11-29 16:28:45",
+   "id": "4069c997-a5a7-4d22-801d-3b9ffd463210",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 1,
+   "title": "Pentagon Denies Iran Used Starlink in Attacks"
+  },
+  {
+   "_cc": "BH",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-11-29 16:49:33",
+   "id": "1f7b1edd-50a1-4099-8e17-f7c626d2668a",
+   "lat": 26.07,
+   "lng": 50.56,
+   "location_name": "Bahrain",
+   "severity": 1,
+   "title": "Bahraini Analyst Welcomes Ofcom License Revocation for LuaLua TV"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-11-29 17:23:28",
+   "id": "f3fb132c-6f17-41cb-b988-267b888b26ce",
+   "lat": 25.645,
+   "lng": 57.776,
+   "location_name": "Bandar-e-Jask, Iran",
+   "severity": 2,
+   "title": "Heavy Air Defense Activity Reported in Bandar-e-Jask, Iran"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-11-29 17:46:39",
+   "id": "55205933-9640-49bc-9a70-ac70fa5ad7b7",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Iran Defends Underground Nuclear Facilities Amid IAEA Dispute"
+  }
+ ],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -232,6 +281,10 @@
   "1e0dfa7c-3408-447a-838c-eecb7be055cc": {
    "sev": 3,
    "t": "2026-11-26T01:08:26Z"
+  },
+  "1f7b1edd-50a1-4099-8e17-f7c626d2668a": {
+   "sev": 1,
+   "t": "2026-11-29T18:01:06Z"
   },
   "20230386-9357-4e8b-a803-431dee3c55ee": {
    "sev": 3,
@@ -485,6 +538,10 @@
    "sev": 3,
    "t": "2026-11-21T23:28:30Z"
   },
+  "4069c997-a5a7-4d22-801d-3b9ffd463210": {
+   "sev": 1,
+   "t": "2026-11-29T18:01:06Z"
+  },
   "41a8fb50-9a1d-49f5-bff8-8c690c4878ad": {
    "sev": 2,
    "t": "2026-11-18T10:19:37Z"
@@ -632,6 +689,10 @@
   "550b93f6-e922-4706-bd31-25c79dcbba82": {
    "sev": 2,
    "t": "2026-11-23T21:44:10Z"
+  },
+  "55205933-9640-49bc-9a70-ac70fa5ad7b7": {
+   "sev": 2,
+   "t": "2026-11-29T18:01:06Z"
   },
   "552a8956-8317-4863-803a-d27c45b88227": {
    "sev": 2,
@@ -792,6 +853,10 @@
   "6bd267f7-3028-4195-b9d0-e5a4db67596a": {
    "sev": 3,
    "t": "2026-11-18T12:59:29Z"
+  },
+  "6be70841-d1bb-45db-a355-c7a55c84e49e": {
+   "sev": 3,
+   "t": "2026-11-29T18:01:06Z"
   },
   "6cc003af-89a6-4106-94e3-a0674204cc9c": {
    "sev": 3,
@@ -1765,6 +1830,10 @@
    "sev": 3,
    "t": "2026-11-28T10:47:54Z"
   },
+  "f3fb132c-6f17-41cb-b988-267b888b26ce": {
+   "sev": 2,
+   "t": "2026-11-29T18:01:06Z"
+  },
   "f4b4122c-3a11-457d-8471-d6daeea375d5": {
    "sev": 3,
    "t": "2026-11-21T23:28:30Z"
@@ -1838,7 +1907,7 @@
  "initialized": true,
  "last_check_day": "2026-11-29",
  "last_digest_slot": "2026-11-29T11",
- "last_run": "2026-11-29T16:14:07Z",
+ "last_run": "2026-11-29T18:01:06Z",
  "scope_version": 3,
  "version": 2
 }
