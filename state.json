@@ -1633,6 +1633,10 @@
    "sev": 2,
    "t": "2026-11-18T12:59:29Z"
   },
+  "dc4c889c-e4d9-4476-8565-a193a6f15245": {
+   "sev": 3,
+   "t": "2026-11-30T00:00:24Z"
+  },
   "dc8efc1c-5d07-4d5f-89ae-90f64e9a963c": {
    "sev": 3,
    "t": "2026-11-26T01:08:26Z"
@@ -1892,9 +1896,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-11-29",
+ "last_check_day": "2026-11-30",
  "last_digest_slot": "2026-11-29T19",
- "last_run": "2026-11-29T22:44:26Z",
+ "last_run": "2026-11-30T00:00:24Z",
  "scope_version": 3,
  "version": 2
 }
