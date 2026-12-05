@@ -1,150 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "QA",
-   "category": "political",
-   "confidence": 45,
-   "created_at": "2026-12-05 13:39:10",
-   "id": "a1bc6a8f-d049-4a23-9618-f4bef8b3b0ee",
-   "lat": 25.285,
-   "lng": 51.531,
-   "location_name": "Doha, Qatar",
-   "severity": 2,
-   "title": "Iran FM Calls Situation Dangerous After F-16 Incident"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 45,
-   "created_at": "2026-12-05 13:42:04",
-   "id": "3cb8b429-9567-4401-bbb6-5a65d74a6e3c",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran Seizes Intact US Corsair Drone Boat"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 55,
-   "created_at": "2026-12-05 13:43:55",
-   "id": "2a728906-e146-4b79-8a9f-9207a5f4330b",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran's Araghchi Says Tehran Only Targets US Bases in Region"
-  },
-  {
-   "_cc": "YE",
-   "category": "political",
-   "confidence": 55,
-   "created_at": "2026-12-05 13:59:03",
-   "id": "48aff50c-b4a8-41b9-b822-4505c67960fb",
-   "lat": 15.55,
-   "lng": 48.52,
-   "location_name": "Yemen",
-   "severity": 2,
-   "title": "Saudi-Led Coalition Announces Military Operation Against Houthis"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 55,
-   "created_at": "2026-12-05 14:05:16",
-   "id": "f1e816ae-43aa-4a93-a01c-ced35fbb3996",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 1,
-   "title": "Iran FM Araghchi in Close Contact With Saudi Arabia, Houthis"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 55,
-   "created_at": "2026-12-05 14:09:33",
-   "id": "1beb337b-9abb-4e28-85f4-4dae44d8ee6b",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 1,
-   "title": "Iran's Araghchi Denies Interference in Lebanon"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-05 14:11:01",
-   "id": "93cd4bb7-fd23-4031-833e-c3fee919d3b5",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran's Araghchi Vows Continued Resistance Amid Threats"
-  },
-  {
-   "_cc": "YE",
-   "category": "conflict",
-   "confidence": 45,
-   "created_at": "2026-12-05 14:11:13",
-   "id": "a70e962e-837d-424e-8669-981aa2e6b9b1",
-   "lat": 15.355,
-   "lng": 44.206,
-   "location_name": "Sana'a, Yemen",
-   "severity": 2,
-   "title": "Saudi Arabia Announces Strike on Yemeni Oil Company in Sana'a"
-  },
-  {
-   "_cc": "SA",
-   "category": "political",
-   "confidence": 45,
-   "created_at": "2026-12-05 14:27:12",
-   "id": "986c55b6-77b9-44aa-b90d-995074d59d00",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "Yemeni Forces Threaten Riyadh Targets, Warn Airlines"
-  },
-  {
-   "_cc": "YE",
-   "category": "economic",
-   "confidence": 30,
-   "created_at": "2026-12-05 14:34:37",
-   "id": "ca6ae1c9-dc01-48ee-a67e-6651b845b07f",
-   "lat": 15.55,
-   "lng": 48.52,
-   "location_name": "Yemen",
-   "severity": 2,
-   "title": "Bab al-Mandeb Shipping at Highest Since December 2023"
-  },
-  {
-   "_cc": "SA",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-05 16:02:29",
-   "id": "1e6d1667-b681-4d13-a23b-3a1b50bfc7bf",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "UFC Broadcast Delay Planned Over Houthi Strike Risk in Riyadh"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 45,
-   "created_at": "2026-12-05 16:35:35",
-   "id": "2e7fef2b-bd86-4873-bd24-514471841e1b",
-   "lat": 26.5,
-   "lng": 56.3,
-   "location_name": "Bandar-e-Jask, Iran",
-   "severity": 2,
-   "title": "Heavy Fighter Jet Activity Near Bandar-e-Jask, Iran"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -161,10 +16,6 @@
   "02fb9b15-e73c-4656-adf0-cea6979d5c98": {
    "sev": 2,
    "t": "2026-11-22T11:51:41Z"
-  },
-  "03073329-8495-4d77-b005-f19216b5add5": {
-   "sev": 2,
-   "t": "2026-11-21T19:43:40Z"
   },
   "03507397-e1bb-4fb2-a71d-6c693a8c7472": {
    "sev": 2,
@@ -297,6 +148,10 @@
   "108abec4-266b-42a4-bb78-3d451e4a8d25": {
    "sev": 3,
    "t": "2026-12-01T05:05:29Z"
+  },
+  "1109be70-fef9-4c51-963c-0908593e0122": {
+   "sev": 3,
+   "t": "2026-12-05T21:35:08Z"
   },
   "11370bae-f7c0-4c59-b283-2a4938978ec8": {
    "sev": 3,
@@ -786,10 +641,6 @@
    "sev": 2,
    "t": "2026-11-28T20:21:00Z"
   },
-  "4d24bb0a-a58e-4c47-b5ad-0d9b173b20be": {
-   "sev": 2,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "4e1ab05d-5249-4050-bb69-d7c6a7867af7": {
    "sev": 3,
    "t": "2026-12-01T23:45:46Z"
@@ -882,10 +733,6 @@
    "sev": 3,
    "t": "2026-11-24T15:05:15Z"
   },
-  "58b4ffec-b0a0-4766-89b6-0326d761ba7f": {
-   "sev": 2,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "58b7b885-0600-484b-b44d-ffd134046352": {
    "sev": 2,
    "t": "2026-11-26T19:16:10Z"
@@ -933,6 +780,10 @@
   "60539729-036a-4520-a192-9c8904570f68": {
    "sev": 3,
    "t": "2026-11-26T19:16:10Z"
+  },
+  "605b8dc0-b538-4309-8e85-b9633e08283e": {
+   "sev": 2,
+   "t": "2026-12-05T21:35:08Z"
   },
   "60d8b0cb-a150-4b99-9ed6-0aed5b0fc6a7": {
    "sev": 2,
@@ -1218,6 +1069,10 @@
    "sev": 3,
    "t": "2026-12-05T09:57:08Z"
   },
+  "82ce1d2e-b432-4bed-8c72-71e54f61063a": {
+   "sev": 2,
+   "t": "2026-12-05T21:35:08Z"
+  },
   "82e21839-1997-4d15-ba84-11d917b3f68f": {
    "sev": 3,
    "t": "2026-12-05T09:57:08Z"
@@ -1346,10 +1201,6 @@
    "sev": 2,
    "t": "2026-12-05T18:43:57Z"
   },
-  "943dd27a-753f-4c1e-b9ae-d746eaeffd86": {
-   "sev": 3,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "94647697-324e-4b1b-8427-0bf7ef431978": {
    "sev": 2,
    "t": "2026-11-28T02:29:01Z"
@@ -1458,10 +1309,6 @@
    "sev": 1,
    "t": "2026-11-29T09:21:32Z"
   },
-  "a1a00cfb-070e-4bda-914b-f88ca6c10657": {
-   "sev": 3,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "a1bc6a8f-d049-4a23-9618-f4bef8b3b0ee": {
    "sev": 2,
    "t": "2026-12-05T18:43:57Z"
@@ -1477,10 +1324,6 @@
   "a2aff027-1fb6-4d7a-8905-a2e07a457045": {
    "sev": 1,
    "t": "2026-11-29T16:14:07Z"
-  },
-  "a2c7e50e-fe47-4246-9b1a-ce58398cf12b": {
-   "sev": 2,
-   "t": "2026-11-21T19:43:40Z"
   },
   "a2f611b6-ee71-4798-98d9-179a2ed0e491": {
    "sev": 2,
@@ -1578,6 +1421,10 @@
    "sev": 3,
    "t": "2026-11-30T21:16:31Z"
   },
+  "ae0d9577-ed3a-4ad0-9c19-f14c055b6d01": {
+   "sev": 3,
+   "t": "2026-12-05T21:35:08Z"
+  },
   "ae8dcb84-e1ea-4420-b93c-df82c0320628": {
    "sev": 3,
    "t": "2026-12-03T19:58:31Z"
@@ -1590,9 +1437,9 @@
    "sev": 2,
    "t": "2026-11-22T21:00:25Z"
   },
-  "b01a22c9-a88c-454b-b805-a55c4adfcc75": {
+  "b0392088-476d-438c-a8be-6aad4a2795b2": {
    "sev": 3,
-   "t": "2026-11-21T19:43:40Z"
+   "t": "2026-12-05T21:35:08Z"
   },
   "b36e1b26-6c20-462a-be80-d8d81ed559d7": {
    "sev": 3,
@@ -1938,10 +1785,6 @@
    "sev": 3,
    "t": "2026-11-24T23:51:52Z"
   },
-  "d88194e8-7376-429c-adbf-f77919605770": {
-   "sev": 3,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "d8c6fb27-9d11-4a6e-bd20-eaea583a9416": {
    "sev": 3,
    "t": "2026-12-01T09:59:22Z"
@@ -2190,10 +2033,6 @@
    "sev": 2,
    "t": "2026-11-25T09:45:29Z"
   },
-  "fb451be2-7f2e-4e1d-a61d-5a55b7477fcb": {
-   "sev": 3,
-   "t": "2026-11-21T19:43:40Z"
-  },
   "fcd3156a-26d3-4981-9612-b86b6be53c41": {
    "sev": 3,
    "t": "2026-11-25T09:45:29Z"
@@ -2210,8 +2049,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-05",
- "last_digest_slot": "2026-12-05T11",
- "last_run": "2026-12-05T18:43:57Z",
+ "last_digest_slot": "2026-12-05T19",
+ "last_run": "2026-12-05T21:35:08Z",
  "scope_version": 3,
  "version": 2
 }
