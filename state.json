@@ -1,78 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-05 06:49:19",
-   "id": "c8c0d20b-4cd3-4d18-a525-be18fd13fb55",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iranian Officials Suggest Khordad-3 May Have Downed US F-16"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-05 07:30:19",
-   "id": "1de1cb35-7a0d-4b57-8e9d-86456ca7d31a",
-   "lat": 26.5,
-   "lng": 57.1,
-   "location_name": "Ziarat Village, Sirik, Iran",
-   "severity": 2,
-   "title": "US Navy Corsair USV Stuck on Beach in Southern Iran"
-  },
-  {
-   "_cc": "QA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-05 07:36:11",
-   "id": "dfe094c8-4632-4fcf-875d-2937535655f0",
-   "lat": 25.35,
-   "lng": 51.18,
-   "location_name": "Qatar",
-   "severity": 2,
-   "title": "HC-130J Likely Not Involved in F-16 Rescue"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-05 07:58:32",
-   "id": "5525401d-b976-400e-b4e6-a6d0e7e8b09b",
-   "lat": 16.7,
-   "lng": 42.1,
-   "location_name": "Farasan Governorate, Saudi Arabia",
-   "severity": 2,
-   "title": "Saudi Civil Defense Issues Alert in Farasan Over Potential Danger"
-  },
-  {
-   "_cc": "QA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-05 09:00:08",
-   "id": "752a2441-4b7c-4bd7-86c0-d637817e4ba2",
-   "lat": 25.35,
-   "lng": 51.18,
-   "location_name": "Qatar",
-   "severity": 2,
-   "title": "Qatar Energy Minister Says Three Facilities Hit, 'Extensive Damage'"
-  },
-  {
-   "_cc": "QA",
-   "category": "economic",
-   "confidence": 55,
-   "created_at": "2026-12-05 09:03:57",
-   "id": "603161c2-9def-4b7c-8569-f53b61758734",
-   "lat": 25.35,
-   "lng": 51.18,
-   "location_name": "Qatar",
-   "severity": 2,
-   "title": "Qatar Minister Announces Three New Gas Trains in 2027"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -125,10 +52,6 @@
   "0553fe81-ad8a-4b51-85e9-5394f54f9823": {
    "sev": 3,
    "t": "2026-11-28T20:21:00Z"
-  },
-  "05873bef-2730-488e-b354-9be21724bb41": {
-   "sev": 3,
-   "t": "2026-11-21T11:44:24Z"
   },
   "064ce7a2-ccd0-4aff-8898-2c85e6647c5d": {
    "sev": 2,
@@ -294,9 +217,9 @@
    "sev": 2,
    "t": "2026-11-24T04:22:46Z"
   },
-  "1a19f5c4-135d-4f93-b494-7ff4c561f19c": {
+  "1a0ac0ba-b2a8-4a75-b9ab-f2dce9687f92": {
    "sev": 3,
-   "t": "2026-11-21T11:44:24Z"
+   "t": "2026-12-05T13:41:14Z"
   },
   "1a3fdb7e-f9c3-48a0-a013-38df91f98c50": {
    "sev": 3,
@@ -402,6 +325,10 @@
    "sev": 3,
    "t": "2026-11-27T12:46:38Z"
   },
+  "2af578a3-4a0f-4ee4-b32c-ab6813286d93": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
+  },
   "2ba1d839-bd67-4a32-8329-cd88f583f1c8": {
    "sev": 3,
    "t": "2026-12-03T10:08:10Z"
@@ -433,10 +360,6 @@
   "2e08ce57-edd1-4477-9cfb-7f755d77c4c5": {
    "sev": 3,
    "t": "2026-11-30T21:16:31Z"
-  },
-  "2e74cb70-f33b-4d12-968e-e284e0ee5295": {
-   "sev": 2,
-   "t": "2026-11-21T12:31:04Z"
   },
   "2f1edc45-e7c6-43e8-b239-80c3a4f9b6a9": {
    "sev": 2,
@@ -521,6 +444,10 @@
   "399ef35f-e346-41f1-80e1-45725a2c6f70": {
    "sev": 1,
    "t": "2026-11-29T16:14:07Z"
+  },
+  "39b00e29-d350-4963-bb39-32c9cc1059f4": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
   },
   "39e38dca-11d8-4afc-a051-bf01085e44c3": {
    "sev": 2,
@@ -633,10 +560,6 @@
   "489f95ba-e60b-4ae8-b3c5-fa112745c54c": {
    "sev": 2,
    "t": "2026-12-01T23:45:46Z"
-  },
-  "4927baf2-b62f-4f33-84da-c47b2b516ec5": {
-   "sev": 3,
-   "t": "2026-11-21T11:44:24Z"
   },
   "4976f50c-0fac-4b87-8c38-1aa5abacdbbf": {
    "sev": 1,
@@ -1090,6 +1013,10 @@
    "sev": 3,
    "t": "2026-12-02T18:36:25Z"
   },
+  "7f4d3cad-b4da-4f1e-ba2c-a76aa3db4975": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
+  },
   "7fb68b83-018e-430f-a907-1a16b46ce265": {
    "sev": 3,
    "t": "2026-11-28T20:21:00Z"
@@ -1109,10 +1036,6 @@
   "81a0b765-4cb9-46b6-881b-685a7568f85f": {
    "sev": 2,
    "t": "2026-11-30T14:36:56Z"
-  },
-  "820c8e68-5bf1-421a-aac9-346f50f7c8ff": {
-   "sev": 2,
-   "t": "2026-11-21T11:44:24Z"
   },
   "8226016a-54ad-4e53-9328-2f66805ac285": {
    "sev": 2,
@@ -1201,6 +1124,10 @@
   "8bd1e671-8159-4574-be4a-de4e318892f9": {
    "sev": 3,
    "t": "2026-11-28T18:33:07Z"
+  },
+  "8d0ff75e-2ef6-4f93-a099-05aab57e0f82": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
   },
   "8d36b492-cb51-43db-b25b-0ef7f756b8d8": {
    "sev": 3,
@@ -1358,6 +1285,10 @@
    "sev": 3,
    "t": "2026-11-21T19:43:40Z"
   },
+  "a1fdd3e8-ea57-46c4-bb20-b2fd7c3162d4": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
+  },
   "a2585b17-441e-4ab1-ba01-8015cf69f6ed": {
    "sev": 2,
    "t": "2026-11-23T09:43:52Z"
@@ -1373,6 +1304,10 @@
   "a2f611b6-ee71-4798-98d9-179a2ed0e491": {
    "sev": 2,
    "t": "2026-11-22T11:51:41Z"
+  },
+  "a3814e79-1943-47d7-9711-896cefe4dca5": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
   },
   "a3b8bdbe-599d-477d-a26a-2db5e8adc121": {
    "sev": 3,
@@ -1429,6 +1364,10 @@
   "a9a35731-8ec4-4e87-99a2-aa66c2e20b7e": {
    "sev": 3,
    "t": "2026-11-23T21:44:10Z"
+  },
+  "a9aa21a3-0cd9-4ca0-a96a-4bc8595e051c": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
   },
   "aa7eed9c-f1c0-49cd-8b7a-73e8eecf053a": {
    "sev": 3,
@@ -1498,6 +1437,10 @@
    "sev": 1,
    "t": "2026-11-30T21:16:31Z"
   },
+  "b45adc85-8603-4cde-aa0f-33bb41300d47": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
+  },
   "b45b5680-2ce9-4132-bcf8-7c66886cbecb": {
    "sev": 2,
    "t": "2026-12-02T18:36:25Z"
@@ -1566,13 +1509,13 @@
    "sev": 2,
    "t": "2026-11-22T14:52:07Z"
   },
-  "bde668bc-792e-4d6b-bee5-73af42062f0b": {
-   "sev": 3,
-   "t": "2026-11-21T11:44:24Z"
-  },
   "be1269b6-a115-4042-a29c-f0ea6f68b2dc": {
    "sev": 2,
    "t": "2026-11-24T23:51:52Z"
+  },
+  "be1aeb32-bf2c-49c8-ae44-f77b1618fd97": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
   },
   "bf21004a-3ac8-45eb-b6ea-91fd8f41edc2": {
    "sev": 2,
@@ -1597,10 +1540,6 @@
   "c0d3c636-d887-4758-ae05-14becc8b1fe5": {
    "sev": 3,
    "t": "2026-12-04T23:11:20Z"
-  },
-  "c13a3266-8b06-4051-8f65-ba9864df9f4f": {
-   "sev": 2,
-   "t": "2026-11-21T12:31:04Z"
   },
   "c2a46c65-089e-4756-9d0e-104a6ea37e46": {
    "sev": 3,
@@ -1743,8 +1682,8 @@
    "t": "2026-12-02T18:36:25Z"
   },
   "ce015768-f772-493a-9f2d-3a9c1015e943": {
-   "sev": 2,
-   "t": "2026-12-04T23:11:20Z"
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
   },
   "ce216729-f589-48c9-9972-6be6a0587629": {
    "sev": 3,
@@ -1765,6 +1704,10 @@
   "cfe5e53f-e286-4c8a-9a3e-be9afb931482": {
    "sev": 4,
    "t": "2026-11-22T03:25:26Z"
+  },
+  "d15470c6-207d-4fd7-904c-00281d8d6414": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
   },
   "d1d2e00c-ee0c-4727-8e4d-f78cc4880c88": {
    "sev": 1,
@@ -1801,10 +1744,6 @@
   "d700b5fd-d1d2-40f7-b30c-c11d4109fcaa": {
    "sev": 3,
    "t": "2026-11-25T09:45:29Z"
-  },
-  "d7f013ec-dbc8-4e3c-9f45-648df54e8abc": {
-   "sev": 3,
-   "t": "2026-11-21T11:44:24Z"
   },
   "d824d8c6-4f97-45bb-a2b9-e8012ae723f7": {
    "sev": 3,
@@ -1897,6 +1836,10 @@
   "e40f3c9e-6dab-4e41-af19-f9cdf472ceb4": {
    "sev": 2,
    "t": "2026-11-27T02:18:08Z"
+  },
+  "e5e7a7d4-1f69-41df-8939-f3829fa2dbb9": {
+   "sev": 3,
+   "t": "2026-12-05T13:41:14Z"
   },
   "e60da749-d4c1-4058-8177-83cd997aa23f": {
    "sev": 3,
@@ -2006,6 +1949,10 @@
    "sev": 3,
    "t": "2026-11-21T23:28:30Z"
   },
+  "f4dbf251-7fe0-4e11-9bc5-9d2cbb09455c": {
+   "sev": 2,
+   "t": "2026-12-05T13:41:14Z"
+  },
   "f5d601eb-73ef-4093-87dd-5a019c1504c0": {
    "sev": 3,
    "t": "2026-11-21T18:16:48Z"
@@ -2070,8 +2017,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-05",
- "last_digest_slot": "2026-12-05T03",
- "last_run": "2026-12-05T09:57:08Z",
+ "last_digest_slot": "2026-12-05T11",
+ "last_run": "2026-12-05T13:41:14Z",
  "scope_version": 3,
  "version": 2
 }
