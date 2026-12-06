@@ -11,6 +11,18 @@
    "location_name": "Saudi Arabia",
    "severity": 2,
    "title": "Jeddah Flights Diverted to Medina Amid Western Saudi Airspace Disruption"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2026-12-06 00:49:08",
+   "id": "ae9fe7cc-ecf3-47a0-bfbf-c0880a3e6e88",
+   "lat": 24.688,
+   "lng": 46.722,
+   "location_name": "Riyadh, Saudi Arabia",
+   "severity": 2,
+   "title": "Saudi Spokesman Says Drone Intercepted Over Riyadh"
   }
  ],
  "events": {
@@ -1422,6 +1434,10 @@
    "sev": 3,
    "t": "2026-12-03T19:58:31Z"
   },
+  "ae9fe7cc-ecf3-47a0-bfbf-c0880a3e6e88": {
+   "sev": 2,
+   "t": "2026-12-06T02:43:39Z"
+  },
   "af79a4ce-53a1-4016-a6e6-26651b6d2813": {
    "sev": 2,
    "t": "2026-12-04T16:05:50Z"
@@ -2039,7 +2055,7 @@
  "initialized": true,
  "last_check_day": "2026-12-06",
  "last_digest_slot": "2026-12-05T19",
- "last_run": "2026-12-06T00:37:03Z",
+ "last_run": "2026-12-06T02:43:39Z",
  "scope_version": 3,
  "version": 2
 }
