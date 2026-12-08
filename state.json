@@ -1,5 +1,30 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 45,
+   "created_at": "2026-12-08 07:54:34",
+   "id": "543f560f-af9d-4c09-af60-3484c7bd1f42",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Chinese Engineers Aid Sanctioned Iranian Aerospace Firm"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-12-08 08:02:14",
+   "id": "a27b56a4-c8c3-4bb2-9c24-d4e1db42af68",
+   "lat": 26.5,
+   "lng": 53.5,
+   "location_name": "Iranian Islands, Persian Gulf",
+   "severity": 1,
+   "title": "IRGC Spokesperson Visits Tunnel Network on Iranian Islands"
+  }
+ ],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -705,6 +730,10 @@
    "sev": 2,
    "t": "2026-11-26T09:30:34Z"
   },
+  "543f560f-af9d-4c09-af60-3484c7bd1f42": {
+   "sev": 2,
+   "t": "2026-12-08T08:40:46Z"
+  },
   "5458ed0c-bcd5-4ce5-aa6f-4ba3d40e24f6": {
    "sev": 2,
    "t": "2026-12-01T23:45:46Z"
@@ -1320,6 +1349,10 @@
   "a1fdd3e8-ea57-46c4-bb20-b2fd7c3162d4": {
    "sev": 3,
    "t": "2026-12-05T13:41:14Z"
+  },
+  "a27b56a4-c8c3-4bb2-9c24-d4e1db42af68": {
+   "sev": 1,
+   "t": "2026-12-08T08:40:46Z"
   },
   "a2aff027-1fb6-4d7a-8905-a2e07a457045": {
    "sev": 1,
@@ -2118,7 +2151,7 @@
  "initialized": true,
  "last_check_day": "2026-12-08",
  "last_digest_slot": "2026-12-08T03",
- "last_run": "2026-12-08T04:58:37Z",
+ "last_run": "2026-12-08T08:40:46Z",
  "scope_version": 3,
  "version": 2
 }
