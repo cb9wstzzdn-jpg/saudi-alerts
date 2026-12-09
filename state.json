@@ -1,66 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-08 21:04:57",
-   "id": "3f516af8-3324-49a2-9384-56f52568191a",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "Airspace Disruption Over Riyadh"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-08 23:57:00",
-   "id": "11bc3935-6a0a-4c88-8b82-926fdca2394c",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "Saudi Authorities Cut Power Near Riyadh's Kingdom Tower After Houthi Strike"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-09 00:10:56",
-   "id": "16e504b6-095d-41a9-846b-24177415bc41",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "Saudi Prince Orders Repairs to Riyadh's Kingdom Tower After Houthi Strike"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-09 00:15:41",
-   "id": "679236a9-83e8-4512-9e02-afd31152a5d2",
-   "lat": 27.131,
-   "lng": 57.087,
-   "location_name": "Minab, Iran",
-   "severity": 2,
-   "title": "US Bill Would Mandate Disclosure of Iran Strike Investigation"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-09 01:06:14",
-   "id": "0461f1da-7c76-438a-a5ad-04b2d78e8aea",
-   "lat": 24.688,
-   "lng": 46.722,
-   "location_name": "Riyadh, Saudi Arabia",
-   "severity": 2,
-   "title": "Flights Suspended at Riyadh Airport"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -433,6 +372,10 @@
   "2af578a3-4a0f-4ee4-b32c-ab6813286d93": {
    "sev": 3,
    "t": "2026-12-05T13:41:14Z"
+  },
+  "2b994d10-7ff1-49ef-a839-82afcd07d78f": {
+   "sev": 3,
+   "t": "2026-12-09T05:35:34Z"
   },
   "2ba1d839-bd67-4a32-8329-cd88f583f1c8": {
    "sev": 3,
@@ -1614,6 +1557,10 @@
    "sev": 3,
    "t": "2026-12-06T17:13:05Z"
   },
+  "b97158cd-6fcf-4d4c-9547-1a83dcbf094f": {
+   "sev": 2,
+   "t": "2026-12-09T05:35:34Z"
+  },
   "ba917b45-6f7d-490a-bce1-f2db98cfae69": {
    "sev": 1,
    "t": "2026-12-07T09:57:15Z"
@@ -2198,8 +2145,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-09",
- "last_digest_slot": "2026-12-08T19",
- "last_run": "2026-12-09T02:05:22Z",
+ "last_digest_slot": "2026-12-09T03",
+ "last_run": "2026-12-09T05:35:34Z",
  "scope_version": 3,
  "version": 2
 }
