@@ -1,5 +1,54 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-10 22:05:28",
+   "id": "1aca2980-5c00-4f63-a4fb-6d5d332b0795",
+   "lat": 25.645,
+   "lng": 57.776,
+   "location_name": "Jask, Iran",
+   "severity": 2,
+   "title": "Missile Launches Reported From Jask, Iran"
+  },
+  {
+   "_cc": "SA",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-12-10 23:26:52",
+   "id": "485e51c0-8b0c-4c89-83a8-fb89c2050204",
+   "lat": 24.688,
+   "lng": 46.722,
+   "location_name": "Riyadh, Saudi Arabia",
+   "severity": 1,
+   "title": "Reuters Removes Video on Houthi Strikes on Riyadh"
+  },
+  {
+   "_cc": "SA",
+   "category": "political",
+   "confidence": 30,
+   "created_at": "2026-12-10 23:31:33",
+   "id": "8227e03f-8e51-4d14-983d-4fb9e78d1608",
+   "lat": 23.89,
+   "lng": 45.08,
+   "location_name": "Saudi Arabia",
+   "severity": 2,
+   "title": "Saudi Crown Prince Calls Off US Trip for G20 Summit"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-11 00:43:56",
+   "id": "34fee77e-f1e5-4237-8ca1-da7d70eec944",
+   "lat": 24.688,
+   "lng": 46.722,
+   "location_name": "Riyadh, Saudi Arabia",
+   "severity": 2,
+   "title": "Airspace Disruption Over Riyadh and Eastern Region"
+  }
+ ],
  "events": {
   "00b91872-ae6d-4373-a7d0-cf39b98c439c": {
    "sev": 2,
@@ -245,6 +294,10 @@
    "sev": 2,
    "t": "2026-11-29T07:07:43Z"
   },
+  "1aca2980-5c00-4f63-a4fb-6d5d332b0795": {
+   "sev": 2,
+   "t": "2026-12-11T01:58:11Z"
+  },
   "1b21a43e-9a90-49da-8b9e-7444b3973521": {
    "sev": 1,
    "t": "2026-12-03T19:58:31Z"
@@ -461,6 +514,10 @@
    "sev": 3,
    "t": "2026-12-01T23:45:46Z"
   },
+  "34fee77e-f1e5-4237-8ca1-da7d70eec944": {
+   "sev": 2,
+   "t": "2026-12-11T01:58:11Z"
+  },
   "358fcfaf-8329-4136-9110-4a67a4b5a193": {
    "sev": 3,
    "t": "2026-12-07T09:57:15Z"
@@ -624,6 +681,10 @@
   "477e26ad-ca5f-4ccb-aa75-b355d5bdcb03": {
    "sev": 2,
    "t": "2026-12-07T23:46:07Z"
+  },
+  "485e51c0-8b0c-4c89-83a8-fb89c2050204": {
+   "sev": 1,
+   "t": "2026-12-11T01:58:11Z"
   },
   "489f6ddd-b60e-47d0-9490-741c963d745a": {
    "sev": 2,
@@ -961,6 +1022,10 @@
    "sev": 1,
    "t": "2026-12-06T10:58:33Z"
   },
+  "7494c48e-8d7f-48e2-a460-a526e62db609": {
+   "sev": 3,
+   "t": "2026-12-11T01:58:11Z"
+  },
   "752a2441-4b7c-4bd7-86c0-d637817e4ba2": {
    "sev": 2,
    "t": "2026-12-05T09:57:08Z"
@@ -1068,6 +1133,10 @@
   "81a0b765-4cb9-46b6-881b-685a7568f85f": {
    "sev": 2,
    "t": "2026-11-30T14:36:56Z"
+  },
+  "8227e03f-8e51-4d14-983d-4fb9e78d1608": {
+   "sev": 2,
+   "t": "2026-12-11T01:58:11Z"
   },
   "823989fc-e697-4566-9efb-e77244491e84": {
    "sev": 3,
@@ -1340,6 +1409,10 @@
   "a2215927-bbf1-4387-aef6-19409b96b0c9": {
    "sev": 3,
    "t": "2026-12-08T20:56:47Z"
+  },
+  "a26e0a9a-6072-4144-9755-6bc3f813b358": {
+   "sev": 3,
+   "t": "2026-12-11T01:58:11Z"
   },
   "a27b56a4-c8c3-4bb2-9c24-d4e1db42af68": {
    "sev": 1,
@@ -1817,6 +1890,10 @@
    "sev": 1,
    "t": "2026-11-27T02:18:08Z"
   },
+  "d5e03ae8-d12b-404f-9eee-89b4e54b2b4b": {
+   "sev": 3,
+   "t": "2026-12-11T01:58:11Z"
+  },
   "d66bb60b-e06b-4a16-b37c-c88185e5412b": {
    "sev": 2,
    "t": "2026-12-04T19:11:21Z"
@@ -2140,9 +2217,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-10",
+ "last_check_day": "2026-12-11",
  "last_digest_slot": "2026-12-10T19",
- "last_run": "2026-12-10T21:04:08Z",
+ "last_run": "2026-12-11T01:58:11Z",
  "scope_version": 3,
  "version": 2
 }
