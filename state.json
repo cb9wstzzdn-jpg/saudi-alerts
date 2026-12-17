@@ -1,5 +1,18 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 55,
+   "created_at": "2026-12-17 15:30:48",
+   "id": "6704c1c0-115a-4c61-a5e8-af6402742cfc",
+   "lat": 29,
+   "lng": 42,
+   "location_name": "Middle East",
+   "severity": 2,
+   "title": "At Least 11 Tankers Hit Across the Middle East in 48 Hours"
+  }
+ ],
  "events": {
   "01a97ec3-b2de-456e-b675-6ce07fb566f7": {
    "sev": 3,
@@ -829,6 +842,10 @@
    "sev": 3,
    "t": "2026-12-07T23:46:07Z"
   },
+  "6704c1c0-115a-4c61-a5e8-af6402742cfc": {
+   "sev": 2,
+   "t": "2026-12-17T15:45:10Z"
+  },
   "679236a9-83e8-4512-9e02-afd31152a5d2": {
    "sev": 2,
    "t": "2026-12-09T02:05:22Z"
@@ -1368,6 +1385,10 @@
   "af79a4ce-53a1-4016-a6e6-26651b6d2813": {
    "sev": 2,
    "t": "2026-12-04T16:05:50Z"
+  },
+  "afffdf0a-eb18-4019-a2e8-c124ab9551b8": {
+   "sev": 3,
+   "t": "2026-12-17T15:45:10Z"
   },
   "b038fdd4-86a9-4fda-a7cc-727921433ac0": {
    "sev": 3,
@@ -2058,7 +2079,7 @@
  "initialized": true,
  "last_check_day": "2026-12-17",
  "last_digest_slot": "2026-12-17T11",
- "last_run": "2026-12-17T14:28:28Z",
+ "last_run": "2026-12-17T15:45:10Z",
  "scope_version": 3,
  "version": 2
 }
