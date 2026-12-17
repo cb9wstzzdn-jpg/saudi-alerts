@@ -11,6 +11,78 @@
    "location_name": "Strait of Hormuz",
    "severity": 2,
    "title": "Brent Crude Jumps 4% on Tanker Attacks, Inventory Draw"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-17 20:09:35",
+   "id": "02f1f7b2-d2b2-4512-9d18-9f86cb2054bb",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "USS George H.W. Bush Deployment Extended Again"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-17 20:15:59",
+   "id": "908fe819-e571-43c7-a9f7-24d5ea890fe3",
+   "lat": 26.5,
+   "lng": 56.3,
+   "location_name": "Iran (Gulf coast)",
+   "severity": 2,
+   "title": "Iran Reports 103 Missile Launches in 24 Hours"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2026-12-17 20:16:32",
+   "id": "b777d98d-de01-4e7a-bdb0-5e915fe1c842",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Iranian President Calls Economic War More Dangerous Than Military Conflict"
+  },
+  {
+   "_cc": "AE",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2026-12-17 21:35:45",
+   "id": "864a18fe-0295-4325-bdb9-7fff93e2759b",
+   "lat": 25.2,
+   "lng": 54.5,
+   "location_name": "Off the Emirati Coast, United Arab Emirates",
+   "severity": 2,
+   "title": "US Navy F/A-18F Declares Emergency Near Emirati Coast"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-17 21:36:09",
+   "id": "4eacd743-e2a3-4861-8400-0c6c185ba054",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "B-1s Supported F-15E WSO Recovery Over Iran"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2026-12-17 22:03:05",
+   "id": "6e7ead04-7944-4734-9da1-1aa4584c34d2",
+   "lat": 17.5,
+   "lng": 44,
+   "location_name": "Najran Province, Saudi Arabia",
+   "severity": 1,
+   "title": "Saudi Alert Issued in Najran Province"
   }
  ],
  "events": {
@@ -33,6 +105,10 @@
   "02e4d389-59cf-4041-bc09-004d1e73573f": {
    "sev": 1,
    "t": "2026-12-16T15:10:08Z"
+  },
+  "02f1f7b2-d2b2-4512-9d18-9f86cb2054bb": {
+   "sev": 2,
+   "t": "2026-12-17T22:54:02Z"
   },
   "035998c4-afd6-4ab5-87e6-d3f6583ceab3": {
    "sev": 3,
@@ -654,6 +730,10 @@
    "sev": 3,
    "t": "2026-12-04T23:11:20Z"
   },
+  "4eacd743-e2a3-4861-8400-0c6c185ba054": {
+   "sev": 2,
+   "t": "2026-12-17T22:54:02Z"
+  },
   "4ee10ca1-1413-46cd-82ea-bf25d03d158a": {
    "sev": 2,
    "t": "2026-12-07T23:46:07Z"
@@ -874,6 +954,10 @@
    "sev": 3,
    "t": "2026-12-04T10:12:10Z"
   },
+  "6e7ead04-7944-4734-9da1-1aa4584c34d2": {
+   "sev": 1,
+   "t": "2026-12-17T22:54:02Z"
+  },
   "6f71520b-e634-4c3a-9152-997dbc68f67b": {
    "sev": 3,
    "t": "2026-12-12T19:24:24Z"
@@ -1070,6 +1154,10 @@
    "sev": 4,
    "t": "2026-12-07T23:46:07Z"
   },
+  "864a18fe-0295-4325-bdb9-7fff93e2759b": {
+   "sev": 2,
+   "t": "2026-12-17T22:54:02Z"
+  },
   "86f32c3e-b0d6-48c3-b9c0-abf6a526255d": {
    "sev": 3,
    "t": "2026-12-05T18:43:57Z"
@@ -1129,6 +1217,10 @@
   "8f9e902b-5785-4e9b-bae6-103c9de7c942": {
    "sev": 2,
    "t": "2026-12-15T08:33:06Z"
+  },
+  "908fe819-e571-43c7-a9f7-24d5ea890fe3": {
+   "sev": 2,
+   "t": "2026-12-17T22:54:02Z"
   },
   "9206b7a7-1589-41cc-a9de-b160ed3b20e3": {
    "sev": 2,
@@ -1397,6 +1489,10 @@
   "b6834c6c-67c2-4f5d-958e-2d18b8be58c2": {
    "sev": 3,
    "t": "2026-12-09T02:05:22Z"
+  },
+  "b777d98d-de01-4e7a-bdb0-5e915fe1c842": {
+   "sev": 2,
+   "t": "2026-12-17T22:54:02Z"
   },
   "b7c8b4de-7f89-4c30-9f48-85ca44ee7555": {
    "sev": 2,
@@ -2031,7 +2127,7 @@
  "initialized": true,
  "last_check_day": "2026-12-17",
  "last_digest_slot": "2026-12-17T19",
- "last_run": "2026-12-17T20:01:58Z",
+ "last_run": "2026-12-17T22:54:02Z",
  "scope_version": 3,
  "version": 2
 }
