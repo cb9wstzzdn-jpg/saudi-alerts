@@ -95,6 +95,18 @@
    "location_name": "Omidiyeh, Iran",
    "severity": 2,
    "title": "Analyst Flags Omidiyeh as New Anti-Ship Missile Launch Site"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-18 01:12:31",
+   "id": "85a71ce7-a5b1-4fef-a91b-51132f80e8ca",
+   "lat": 19.3,
+   "lng": 47.1,
+   "location_name": "Sharurah, Saudi Arabia",
+   "severity": 1,
+   "title": "Ukrainian Il-76MD Flies to Sharurah, Saudi Arabia"
   }
  ],
  "events": {
@@ -1030,6 +1042,10 @@
    "sev": 2,
    "t": "2026-12-14T11:02:12Z"
   },
+  "731e6092-5a09-44b3-9d37-99832fdc3039": {
+   "sev": 3,
+   "t": "2026-12-18T02:07:49Z"
+  },
   "7334a7f6-42a1-4555-9af5-904a4bcb28d2": {
    "sev": 3,
    "t": "2026-12-09T02:05:22Z"
@@ -1165,6 +1181,10 @@
   "8563b711-c802-4878-8909-9b0559087ec3": {
    "sev": 4,
    "t": "2026-12-17T14:28:28Z"
+  },
+  "85a71ce7-a5b1-4fef-a91b-51132f80e8ca": {
+   "sev": 1,
+   "t": "2026-12-18T02:07:49Z"
   },
   "86449dc4-1848-47e2-8182-150265bae44c": {
    "sev": 4,
@@ -2141,9 +2161,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-17",
+ "last_check_day": "2026-12-18",
  "last_digest_slot": "2026-12-17T19",
- "last_run": "2026-12-17T23:33:57Z",
+ "last_run": "2026-12-18T02:07:49Z",
  "scope_version": 3,
  "version": 2
 }
