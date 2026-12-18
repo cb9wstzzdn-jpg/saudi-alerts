@@ -1,114 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "GW",
-   "category": "economic",
-   "confidence": 55,
-   "created_at": "2026-12-17 19:45:22",
-   "id": "88150f72-e152-4365-bd7f-6ba5863dcefa",
-   "lat": 26.5,
-   "lng": 56.3,
-   "location_name": "Strait of Hormuz",
-   "severity": 2,
-   "title": "Brent Crude Jumps 4% on Tanker Attacks, Inventory Draw"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-17 20:09:35",
-   "id": "02f1f7b2-d2b2-4512-9d18-9f86cb2054bb",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "USS George H.W. Bush Deployment Extended Again"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-17 20:15:59",
-   "id": "908fe819-e571-43c7-a9f7-24d5ea890fe3",
-   "lat": 26.5,
-   "lng": 56.3,
-   "location_name": "Iran (Gulf coast)",
-   "severity": 2,
-   "title": "Iran Reports 103 Missile Launches in 24 Hours"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 55,
-   "created_at": "2026-12-17 20:16:32",
-   "id": "b777d98d-de01-4e7a-bdb0-5e915fe1c842",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iranian President Calls Economic War More Dangerous Than Military Conflict"
-  },
-  {
-   "_cc": "AE",
-   "category": "conflict",
-   "confidence": 45,
-   "created_at": "2026-12-17 21:35:45",
-   "id": "864a18fe-0295-4325-bdb9-7fff93e2759b",
-   "lat": 25.2,
-   "lng": 54.5,
-   "location_name": "Off the Emirati Coast, United Arab Emirates",
-   "severity": 2,
-   "title": "US Navy F/A-18F Declares Emergency Near Emirati Coast"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-17 21:36:09",
-   "id": "4eacd743-e2a3-4861-8400-0c6c185ba054",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "B-1s Supported F-15E WSO Recovery Over Iran"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 45,
-   "created_at": "2026-12-17 22:03:05",
-   "id": "6e7ead04-7944-4734-9da1-1aa4584c34d2",
-   "lat": 17.5,
-   "lng": 44,
-   "location_name": "Najran Province, Saudi Arabia",
-   "severity": 1,
-   "title": "Saudi Alert Issued in Najran Province"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-17 22:55:38",
-   "id": "6b550df9-77d7-4075-971d-f9e9efec7a8a",
-   "lat": 30.763,
-   "lng": 49.702,
-   "location_name": "Omidiyeh, Iran",
-   "severity": 2,
-   "title": "Analyst Flags Omidiyeh as New Anti-Ship Missile Launch Site"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-18 01:12:31",
-   "id": "85a71ce7-a5b1-4fef-a91b-51132f80e8ca",
-   "lat": 19.3,
-   "lng": 47.1,
-   "location_name": "Sharurah, Saudi Arabia",
-   "severity": 1,
-   "title": "Ukrainian Il-76MD Flies to Sharurah, Saudi Arabia"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "01a97ec3-b2de-456e-b675-6ce07fb566f7": {
    "sev": 3,
@@ -257,10 +148,6 @@
   "11bc3935-6a0a-4c88-8b82-926fdca2394c": {
    "sev": 2,
    "t": "2026-12-09T02:05:22Z"
-  },
-  "126243f0-2e46-4311-9f81-065768e5bc53": {
-   "sev": 2,
-   "t": "2026-12-04T07:11:36Z"
   },
   "139c66b7-86a6-4c21-aa85-8a67cb89ba80": {
    "sev": 3,
@@ -486,6 +373,10 @@
    "sev": 2,
    "t": "2026-12-13T14:58:48Z"
   },
+  "2d0ca00b-4f83-450e-9b34-64fa39be73b6": {
+   "sev": 2,
+   "t": "2026-12-18T08:28:51Z"
+  },
   "2d78b5bb-bdaf-4e74-95e2-47dd7bf2e04e": {
    "sev": 3,
    "t": "2026-12-13T23:44:26Z"
@@ -662,10 +553,6 @@
    "sev": 3,
    "t": "2026-12-08T16:31:19Z"
   },
-  "4086fd36-7a0e-48ce-ac43-eb23eb776e41": {
-   "sev": 3,
-   "t": "2026-12-04T07:11:36Z"
-  },
   "4454026f-8e15-457f-97a7-045a1ac86c9b": {
    "sev": 3,
    "t": "2026-12-09T14:44:46Z"
@@ -733,14 +620,6 @@
   "4aa0b5ac-10df-4db8-bd73-4fc899917eaf": {
    "sev": 3,
    "t": "2026-12-17T00:53:02Z"
-  },
-  "4bb56492-af1c-44a8-90f9-c8bde9222c66": {
-   "sev": 2,
-   "t": "2026-12-04T07:11:36Z"
-  },
-  "4bf30906-e7dd-424d-b1af-5dfb9215c7f6": {
-   "sev": 3,
-   "t": "2026-12-04T07:11:36Z"
   },
   "4ca019c4-ee52-4af4-9c1d-8c6138251ded": {
    "sev": 2,
@@ -846,10 +725,6 @@
    "sev": 3,
    "t": "2026-12-17T14:28:28Z"
   },
-  "5e068316-9dea-47ca-92dd-4aa6b08ee48f": {
-   "sev": 3,
-   "t": "2026-12-04T07:11:36Z"
-  },
   "5fc9709d-484a-47ba-92d9-cd3d7dad1ee6": {
    "sev": 2,
    "t": "2026-12-11T18:00:29Z"
@@ -865,6 +740,10 @@
   "60d30492-59f6-44b4-8cef-448b27433ebd": {
    "sev": 3,
    "t": "2026-12-13T23:44:26Z"
+  },
+  "60e32f46-61b3-4b19-bb2e-91e7f68eb541": {
+   "sev": 3,
+   "t": "2026-12-18T08:28:51Z"
   },
   "612ab241-11de-4d1c-9fcc-22c2b4f6d2dd": {
    "sev": 3,
@@ -885,10 +764,6 @@
   "63a9bdd4-1f02-4011-8478-881194c14446": {
    "sev": 3,
    "t": "2026-12-17T14:28:28Z"
-  },
-  "6461fcba-3317-4c84-a05a-0adf798ff5c9": {
-   "sev": 2,
-   "t": "2026-12-04T07:11:36Z"
   },
   "64fb7d7a-05f4-42e2-accb-9f059f00b6a1": {
    "sev": 3,
@@ -1037,6 +912,10 @@
   "72196e29-60c3-4c9f-a5fc-ef23991398dd": {
    "sev": 3,
    "t": "2026-12-16T03:55:30Z"
+  },
+  "721f4f15-969e-4763-a822-6b7a5d449fdc": {
+   "sev": 1,
+   "t": "2026-12-18T08:28:51Z"
   },
   "72b064e4-5d15-43ca-8169-db36b5b1ddca": {
    "sev": 2,
@@ -1534,10 +1413,6 @@
    "sev": 2,
    "t": "2026-12-12T03:55:58Z"
   },
-  "b83447ca-9718-4785-9bd2-3cc8ced844b0": {
-   "sev": 3,
-   "t": "2026-12-04T07:11:36Z"
-  },
   "b8475886-3c0c-4f09-8e0c-e1ff7692cdfb": {
    "sev": 3,
    "t": "2026-12-15T16:59:57Z"
@@ -1545,6 +1420,10 @@
   "b93fb13c-a5b3-439f-b2e9-b41e3a51e119": {
    "sev": 3,
    "t": "2026-12-06T17:13:05Z"
+  },
+  "b96e504f-2b64-4696-a944-f779c0f01fe9": {
+   "sev": 2,
+   "t": "2026-12-18T08:28:51Z"
   },
   "b97158cd-6fcf-4d4c-9547-1a83dcbf094f": {
    "sev": 2,
@@ -1605,6 +1484,10 @@
   "c05bb9c3-89bd-4465-a0c5-f63691ceaca3": {
    "sev": 2,
    "t": "2026-12-07T23:46:07Z"
+  },
+  "c0ce7ba7-e32f-400c-a206-0116232409f5": {
+   "sev": 3,
+   "t": "2026-12-18T08:28:51Z"
   },
   "c0d3c636-d887-4758-ae05-14becc8b1fe5": {
    "sev": 3,
@@ -1793,6 +1676,10 @@
   "d82c96a0-5e03-4dfd-b665-ab42b06cc0fd": {
    "sev": 3,
    "t": "2026-12-08T20:56:47Z"
+  },
+  "d8406a20-f0c7-453b-b467-215061aef59a": {
+   "sev": 3,
+   "t": "2026-12-18T08:28:51Z"
   },
   "d8d2c1d6-b984-440f-a156-262ddffa6ab7": {
    "sev": 3,
@@ -2094,10 +1981,6 @@
    "sev": 2,
    "t": "2026-12-17T08:59:56Z"
   },
-  "f91ae3e4-bd7b-4bf3-bd83-ce8d898b337f": {
-   "sev": 3,
-   "t": "2026-12-04T07:11:36Z"
-  },
   "f98120a0-e162-4cff-bbe3-451dabb1c1db": {
    "sev": 2,
    "t": "2026-12-17T14:28:28Z"
@@ -2162,8 +2045,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-18",
- "last_digest_slot": "2026-12-17T19",
- "last_run": "2026-12-18T02:41:39Z",
+ "last_digest_slot": "2026-12-18T03",
+ "last_run": "2026-12-18T08:28:51Z",
  "scope_version": 3,
  "version": 2
 }
