@@ -11,6 +11,18 @@
    "location_name": "South of Fujairah Anchorage, United Arab Emirates",
    "severity": 2,
    "title": "Ship-to-Ship Transfer Observed South of Fujairah Anchorage"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 30,
+   "created_at": "2026-12-19 00:31:44",
+   "id": "552fa889-430d-47bc-b9f2-7d8276933c6b",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Iran Accuses US of Arming Dissidents, Seizes Weapons"
   }
  ],
  "events": {
@@ -718,6 +730,10 @@
    "sev": 2,
    "t": "2026-12-05T09:57:08Z"
   },
+  "552fa889-430d-47bc-b9f2-7d8276933c6b": {
+   "sev": 2,
+   "t": "2026-12-19T02:20:07Z"
+  },
   "557a9e52-f84d-4b79-9a90-fe543656f30b": {
    "sev": 2,
    "t": "2026-12-17T14:28:28Z"
@@ -1097,10 +1113,6 @@
   "83cde4e4-58f0-4119-b507-07da04ee261a": {
    "sev": 2,
    "t": "2026-12-12T03:55:58Z"
-  },
-  "845df07d-57a5-4cd8-9bc8-b5804dceee15": {
-   "sev": 2,
-   "t": "2026-12-05T01:50:40Z"
   },
   "84fabf25-1578-4bd6-adc6-0fbda63e3dd1": {
    "sev": 3,
@@ -2109,9 +2121,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-18",
+ "last_check_day": "2026-12-19",
  "last_digest_slot": "2026-12-18T19",
- "last_run": "2026-12-18T23:33:52Z",
+ "last_run": "2026-12-19T02:20:07Z",
  "scope_version": 3,
  "version": 2
 }
