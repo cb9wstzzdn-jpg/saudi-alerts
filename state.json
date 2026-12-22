@@ -1,66 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-21 19:38:46",
-   "id": "2b23bd38-b5f5-442e-b126-c95985517c56",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Liberman Accuses Netanyahu of Ordering Illegal Strike on Iran"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-21 20:49:48",
-   "id": "5f467b9f-8e78-43d6-88ad-d88018c69580",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Expert Warns Iran's Economic Crisis Could Destabilize Regime"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-21 21:28:24",
-   "id": "28293a29-f761-41fe-8749-9d6356b430b1",
-   "lat": 35.694,
-   "lng": 51.422,
-   "location_name": "Tehran, Iran",
-   "severity": 2,
-   "title": "AI Geolocates Tehran Car Bomb Site From Photo"
-  },
-  {
-   "_cc": "BH",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-21 22:33:12",
-   "id": "e6681742-138e-47f4-908e-50007df50df1",
-   "lat": 26.07,
-   "lng": 50.56,
-   "location_name": "Bahrain",
-   "severity": 2,
-   "title": "UAE Cargo Plane From Morocco Diverts to Bahrain"
-  },
-  {
-   "_cc": "KW",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-21 23:26:45",
-   "id": "a10cd2d9-5d05-47f7-ab42-2253ac56ba42",
-   "lat": 29.31,
-   "lng": 47.48,
-   "location_name": "Kuwait",
-   "severity": 2,
-   "title": "IRGC Says Kuwait Attacks Respond to US Airspace Violations"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -1746,6 +1685,10 @@
    "sev": 3,
    "t": "2026-12-21T09:37:21Z"
   },
+  "ddd4d940-054f-45fd-ae8a-3a53e43d4236": {
+   "sev": 3,
+   "t": "2026-12-22T04:51:10Z"
+  },
   "dddb5734-d111-4c48-ba10-264d47bcc069": {
    "sev": 3,
    "t": "2026-12-14T23:23:48Z"
@@ -2022,8 +1965,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-22",
- "last_digest_slot": "2026-12-21T19",
- "last_run": "2026-12-22T01:49:40Z",
+ "last_digest_slot": "2026-12-22T03",
+ "last_run": "2026-12-22T04:51:10Z",
  "scope_version": 3,
  "version": 2
 }
