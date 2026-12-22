@@ -11,6 +11,66 @@
    "location_name": "Yemen",
    "severity": 2,
    "title": "EU Blames Houthis for Yemen Displacement Crisis"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2026-12-22 21:17:37",
+   "id": "b012a12b-8552-4741-aed9-621f027db7e0",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "US Finds Nvidia Chips in Iranian Drones That Attacked Forces"
+  },
+  {
+   "_cc": "GW",
+   "category": "conflict",
+   "confidence": 55,
+   "created_at": "2026-12-22 22:21:35",
+   "id": "f1d68ab7-2dd0-4247-be2c-7b6e7e2cf946",
+   "lat": 26.5,
+   "lng": 56.3,
+   "location_name": "Strait of Hormuz",
+   "severity": 2,
+   "title": "VLCC Turns Around in Strait of Hormuz Under US Air Escort"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 55,
+   "created_at": "2026-12-22 22:33:26",
+   "id": "d111e607-0fae-4b19-84de-3ac08ee1ca46",
+   "lat": 24,
+   "lng": 41,
+   "location_name": "Western Region, Saudi Arabia",
+   "severity": 2,
+   "title": "Saudi Arabia Intercepts Drone and Cruise Missile in Western Region"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-22 23:01:35",
+   "id": "120841c0-6eac-4768-bf0d-5e160253a0b1",
+   "lat": 17.4667,
+   "lng": 47.1167,
+   "location_name": "Sharurah, Saudi Arabia",
+   "severity": 2,
+   "title": "Ukraine Air Force Delivery Flies to Sharurah, Saudi Arabia"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-12-22 23:50:07",
+   "id": "868b224e-c498-4d30-b876-fb8af6ae8134",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 1,
+   "title": "Trump Says Iran's Missile and Drone Manufacturing Has Declined"
   }
  ],
  "events": {
@@ -161,6 +221,10 @@
   "11bc3935-6a0a-4c88-8b82-926fdca2394c": {
    "sev": 2,
    "t": "2026-12-09T02:05:22Z"
+  },
+  "120841c0-6eac-4768-bf0d-5e160253a0b1": {
+   "sev": 2,
+   "t": "2026-12-22T23:56:14Z"
   },
   "12ae8c1b-b976-44c8-ae6d-94f119f50e79": {
    "sev": 2,
@@ -694,6 +758,10 @@
    "sev": 2,
    "t": "2026-12-09T14:44:46Z"
   },
+  "5a5589ba-002e-47fc-9daf-54024c58b266": {
+   "sev": 3,
+   "t": "2026-12-22T23:56:14Z"
+  },
   "5a73ea61-3540-41f4-81d8-7a210af1508f": {
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
@@ -1066,6 +1134,10 @@
    "sev": 2,
    "t": "2026-12-17T22:54:02Z"
   },
+  "868b224e-c498-4d30-b876-fb8af6ae8134": {
+   "sev": 1,
+   "t": "2026-12-22T23:56:14Z"
+  },
   "8791d7be-a482-4fcf-b095-e12a5ccf71ae": {
    "sev": 1,
    "t": "2026-12-16T03:55:30Z"
@@ -1346,6 +1418,10 @@
    "sev": 3,
    "t": "2026-12-17T15:45:10Z"
   },
+  "b012a12b-8552-4741-aed9-621f027db7e0": {
+   "sev": 2,
+   "t": "2026-12-22T23:56:14Z"
+  },
   "b0301afa-d9bb-4af2-aa7b-ffb7339fddb7": {
    "sev": 2,
    "t": "2026-12-22T19:30:15Z"
@@ -1613,6 +1689,10 @@
   "d0cb40f1-8308-4b3a-853d-50341aff5496": {
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
+  },
+  "d111e607-0fae-4b19-84de-3ac08ee1ca46": {
+   "sev": 2,
+   "t": "2026-12-22T23:56:14Z"
   },
   "d150ca92-f285-4424-bbad-495a73ee4acd": {
    "sev": 2,
@@ -1914,6 +1994,10 @@
    "sev": 3,
    "t": "2026-12-12T19:24:24Z"
   },
+  "f1d68ab7-2dd0-4247-be2c-7b6e7e2cf946": {
+   "sev": 2,
+   "t": "2026-12-22T23:56:14Z"
+  },
   "f2576cc2-5cf7-4142-8dfa-472aa8cd0fb7": {
    "sev": 3,
    "t": "2026-12-14T11:02:12Z"
@@ -2023,7 +2107,7 @@
  "initialized": true,
  "last_check_day": "2026-12-22",
  "last_digest_slot": "2026-12-22T19",
- "last_run": "2026-12-22T21:05:53Z",
+ "last_run": "2026-12-22T23:56:14Z",
  "scope_version": 3,
  "version": 2
 }
