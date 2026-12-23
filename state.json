@@ -13,14 +13,14 @@
    "title": "EU Blames Houthis for Yemen Displacement Crisis"
   },
   {
-   "_cc": "IR",
+   "_cc": "SA",
    "category": "conflict",
    "confidence": 45,
    "created_at": "2026-12-22 21:17:37",
    "id": "b012a12b-8552-4741-aed9-621f027db7e0",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
+   "lat": 30,
+   "lng": 42,
+   "location_name": "Middle East",
    "severity": 2,
    "title": "US Finds Nvidia Chips in Iranian Drones That Attacked Forces"
   },
@@ -2105,9 +2105,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-22",
+ "last_check_day": "2026-12-23",
  "last_digest_slot": "2026-12-22T19",
- "last_run": "2026-12-22T23:56:14Z",
+ "last_run": "2026-12-23T01:18:15Z",
  "scope_version": 3,
  "version": 2
 }
