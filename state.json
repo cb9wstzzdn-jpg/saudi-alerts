@@ -11,6 +11,18 @@
    "location_name": "Riyadh, Saudi Arabia",
    "severity": 2,
    "title": "Saudi Air Defences Intercept Four Houthi Drones"
+  },
+  {
+   "_cc": "YE",
+   "category": "conflict",
+   "confidence": 55,
+   "created_at": "2026-12-23 20:51:30",
+   "id": "85309d21-626a-4b5a-80d6-9bc6f48cb52c",
+   "lat": 15.24329,
+   "lng": 45.45485,
+   "location_name": "South of Marib, Yemen",
+   "severity": 2,
+   "title": "Yemeni Forces Strike Houthi Pickup With FPV Drone South of Marib"
   }
  ],
  "events": {
@@ -449,6 +461,10 @@
   "3a74baac-76b9-4ccb-bc5e-b7db4e7d806c": {
    "sev": 2,
    "t": "2026-12-21T17:49:24Z"
+  },
+  "3acac509-d43c-4747-af33-faf2fc781e50": {
+   "sev": 3,
+   "t": "2026-12-23T23:46:19Z"
   },
   "3b24e0ae-0c98-4ecf-925e-2a44a066c313": {
    "sev": 2,
@@ -994,6 +1010,10 @@
    "sev": 3,
    "t": "2026-12-12T19:24:24Z"
   },
+  "85309d21-626a-4b5a-80d6-9bc6f48cb52c": {
+   "sev": 2,
+   "t": "2026-12-23T23:46:19Z"
+  },
   "8563b711-c802-4878-8909-9b0559087ec3": {
    "sev": 4,
    "t": "2026-12-17T14:28:28Z"
@@ -1422,6 +1442,10 @@
    "sev": 3,
    "t": "2026-12-19T21:45:21Z"
   },
+  "c0ad145d-78ac-444b-b03c-2df735f22a66": {
+   "sev": 3,
+   "t": "2026-12-23T23:46:19Z"
+  },
   "c0ce7ba7-e32f-400c-a206-0116232409f5": {
    "sev": 3,
    "t": "2026-12-18T08:28:51Z"
@@ -1806,6 +1830,10 @@
    "sev": 3,
    "t": "2026-12-16T18:52:40Z"
   },
+  "ea6ba6ca-c868-4d22-93de-e0d7a960f344": {
+   "sev": 3,
+   "t": "2026-12-23T23:46:19Z"
+  },
   "eaf4a54f-10c1-4053-b8cb-2891cecac099": {
    "sev": 3,
    "t": "2026-12-14T05:36:13Z"
@@ -1971,7 +1999,7 @@
  "initialized": true,
  "last_check_day": "2026-12-23",
  "last_digest_slot": "2026-12-23T19",
- "last_run": "2026-12-23T20:46:51Z",
+ "last_run": "2026-12-23T23:46:19Z",
  "scope_version": 3,
  "version": 2
 }
