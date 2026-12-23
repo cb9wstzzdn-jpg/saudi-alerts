@@ -1,5 +1,18 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "IR",
+   "category": "economic",
+   "confidence": 55,
+   "created_at": "2026-12-23 05:30:42",
+   "id": "faeb3d1c-23a6-46c8-9a8e-a19f4186630d",
+   "lat": 20,
+   "lng": 0,
+   "location_name": "Global",
+   "severity": 2,
+   "title": "Oil Prices Fall Slightly After Trump Says No Iran Attack Plan"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -304,10 +317,6 @@
   "2b39bd78-14cf-4984-83f0-7f78274f3cff": {
    "sev": 2,
    "t": "2026-12-16T03:55:30Z"
-  },
-  "2b994d10-7ff1-49ef-a839-82afcd07d78f": {
-   "sev": 3,
-   "t": "2026-12-09T05:35:34Z"
   },
   "2bf49e88-dc80-4989-be4e-90f58ce7e713": {
    "sev": 4,
@@ -1373,10 +1382,6 @@
    "sev": 2,
    "t": "2026-12-18T08:28:51Z"
   },
-  "b97158cd-6fcf-4d4c-9547-1a83dcbf094f": {
-   "sev": 2,
-   "t": "2026-12-09T05:35:34Z"
-  },
   "b9c73dac-cad4-4486-ad21-88e8a56c0061": {
    "sev": 3,
    "t": "2026-12-12T03:55:58Z"
@@ -1921,6 +1926,10 @@
    "sev": 3,
    "t": "2026-12-22T15:48:11Z"
   },
+  "faeb3d1c-23a6-46c8-9a8e-a19f4186630d": {
+   "sev": 2,
+   "t": "2026-12-23T07:23:44Z"
+  },
   "fb3690bf-240c-4935-ab8c-b4f372eb3e06": {
    "sev": 3,
    "t": "2026-12-13T14:58:48Z"
@@ -1970,7 +1979,7 @@
  "initialized": true,
  "last_check_day": "2026-12-23",
  "last_digest_slot": "2026-12-23T03",
- "last_run": "2026-12-23T05:30:05Z",
+ "last_run": "2026-12-23T07:23:44Z",
  "scope_version": 3,
  "version": 2
 }
