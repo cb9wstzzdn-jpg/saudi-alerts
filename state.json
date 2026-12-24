@@ -1,42 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "YE",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-24 06:40:30",
-   "id": "032e753d-abf9-48b5-ba70-0dab06586954",
-   "lat": 13.6,
-   "lng": 44,
-   "location_name": "Taiz Province, Yemen",
-   "severity": 2,
-   "title": "Houthis Killed 21 Civilians in Taiz Province in 5 Days"
-  },
-  {
-   "_cc": "YE",
-   "category": "humanitarian",
-   "confidence": 55,
-   "created_at": "2026-12-24 08:52:43",
-   "id": "f5263584-0852-41d5-8f0b-34eb3aff1fe9",
-   "lat": 13.58,
-   "lng": 44.021,
-   "location_name": "Taiz, Yemen",
-   "severity": 2,
-   "title": "UN Says 1 Million Trapped in Yemen's Taiz, Demands Release of Detained Staff"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-24 09:53:52",
-   "id": "0d1abb0c-003a-4c3f-8a78-bd8bd8a24094",
-   "lat": 27.186,
-   "lng": 56.281,
-   "location_name": "Bandar Abbas, Hormozgan Province, Iran",
-   "severity": 2,
-   "title": "Reported: SAM Launched From Bandar Abbas, Iran"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -109,6 +72,10 @@
   "08204b42-c139-4bd5-acae-fb9d13da9944": {
    "sev": 3,
    "t": "2026-12-24T00:56:48Z"
+  },
+  "093d17fa-d9ae-418c-821d-8e3a96e9edb2": {
+   "sev": 2,
+   "t": "2026-12-24T14:57:16Z"
   },
   "09998f68-1416-43af-aa08-634f687e99d0": {
    "sev": 3,
@@ -726,6 +693,10 @@
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
   },
+  "61b6bf37-608a-4867-b353-c13c5937144f": {
+   "sev": 2,
+   "t": "2026-12-24T14:57:16Z"
+  },
   "62df5186-005e-4b0b-a370-1adcea112cea": {
    "sev": 2,
    "t": "2026-12-10T21:04:08Z"
@@ -829,6 +800,10 @@
   "6d670424-8dd0-47ef-8fcd-0a50c89e0ef9": {
    "sev": 3,
    "t": "2026-12-14T23:23:48Z"
+  },
+  "6e62eba9-f9a4-4b6b-806d-433134c7aca2": {
+   "sev": 2,
+   "t": "2026-12-24T14:57:16Z"
   },
   "6e692a25-2b8f-4f69-9c33-dbe46284dc9b": {
    "sev": 3,
@@ -1186,6 +1161,10 @@
    "sev": 3,
    "t": "2026-12-17T07:07:41Z"
   },
+  "9c83215b-0d3e-4351-9c1b-7a2cccbced8b": {
+   "sev": 3,
+   "t": "2026-12-24T14:57:16Z"
+  },
   "9d3bb80f-004f-4542-aac4-0314255e4799": {
    "sev": 3,
    "t": "2026-12-22T15:48:11Z"
@@ -1346,6 +1325,10 @@
    "sev": 2,
    "t": "2026-12-12T19:24:24Z"
   },
+  "b2756450-a61e-4da7-838f-ec7ffae28931": {
+   "sev": 3,
+   "t": "2026-12-24T14:57:16Z"
+  },
   "b3116ceb-f401-408e-8dcb-0df00841f4ae": {
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
@@ -1481,6 +1464,10 @@
   "c51f4abf-6569-4e26-94bd-a8074ea7a9e6": {
    "sev": 3,
    "t": "2026-12-24T00:56:48Z"
+  },
+  "c53333ee-9651-42da-87ec-382bcda10d40": {
+   "sev": 2,
+   "t": "2026-12-24T14:57:16Z"
   },
   "c54db9fd-9f7a-4eee-9de5-94cf4136d900": {
    "sev": 3,
@@ -1685,6 +1672,10 @@
   "d9c4537b-bc5e-459b-912e-7a7ce39f6394": {
    "sev": 2,
    "t": "2026-12-21T19:32:16Z"
+  },
+  "da31ed3b-3e6c-416c-bae4-e4ad1c1b3ad3": {
+   "sev": 2,
+   "t": "2026-12-24T14:57:16Z"
   },
   "db1290a3-289f-4db7-b07a-e9751db2165c": {
    "sev": 1,
@@ -1954,6 +1945,10 @@
    "sev": 3,
    "t": "2026-12-19T14:21:35Z"
   },
+  "f8bfe40b-d170-4a23-8203-8a9c9b29c2ac": {
+   "sev": 3,
+   "t": "2026-12-24T14:57:16Z"
+  },
   "f8e98b3d-be59-4b96-8c67-a8621412d4ba": {
    "sev": 2,
    "t": "2026-12-17T08:59:56Z"
@@ -1998,6 +1993,10 @@
    "sev": 2,
    "t": "2026-12-15T16:59:57Z"
   },
+  "fd72551a-37af-40c1-8592-036e2e505ebb": {
+   "sev": 3,
+   "t": "2026-12-24T14:57:16Z"
+  },
   "fe6d94b8-3a66-4f0e-afd1-c6fcae988f25": {
    "sev": 3,
    "t": "2026-12-21T19:32:16Z"
@@ -2018,8 +2017,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-24",
- "last_digest_slot": "2026-12-24T03",
- "last_run": "2026-12-24T10:58:03Z",
+ "last_digest_slot": "2026-12-24T11",
+ "last_run": "2026-12-24T14:57:16Z",
  "scope_version": 3,
  "version": 2
 }
