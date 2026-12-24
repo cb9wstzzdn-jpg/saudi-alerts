@@ -1,18 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-24 15:37:56",
-   "id": "133a2753-7850-44c2-a711-8d4e9afe0784",
-   "lat": 24.7,
-   "lng": 46.7,
-   "location_name": "Riyadh and Eastern Province, Saudi Arabia",
-   "severity": 2,
-   "title": "Airspace Disruption Over Riyadh and Eastern Province"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -922,6 +909,10 @@
    "sev": 3,
    "t": "2026-12-21T17:49:24Z"
   },
+  "76af89db-ed01-4384-b19a-37f27d1f7c85": {
+   "sev": 3,
+   "t": "2026-12-24T20:34:54Z"
+  },
   "770e246d-b725-4116-b21d-29b0dd136dde": {
    "sev": 3,
    "t": "2026-12-11T18:00:29Z"
@@ -1626,6 +1617,10 @@
    "sev": 3,
    "t": "2026-12-13T23:44:26Z"
   },
+  "d1eea50c-c2ff-4f3a-a5b9-194a30d453ad": {
+   "sev": 3,
+   "t": "2026-12-24T20:34:54Z"
+  },
   "d1fc8aa8-61a0-42bd-bbad-de996444659c": {
    "sev": 3,
    "t": "2026-12-12T19:24:24Z"
@@ -1871,8 +1866,8 @@
    "t": "2026-12-24T07:19:53Z"
   },
   "ed44f634-c072-45bb-ac5d-e1e3e82ebf47": {
-   "sev": 2,
-   "t": "2026-12-23T20:46:51Z"
+   "sev": 3,
+   "t": "2026-12-24T20:34:54Z"
   },
   "ee4c4526-5fd8-49a8-ac27-206d574acf28": {
    "sev": 2,
@@ -2022,6 +2017,10 @@
    "sev": 2,
    "t": "2026-12-15T16:59:57Z"
   },
+  "fcdbf6dc-6572-41f9-bb8a-56ffdf176517": {
+   "sev": 3,
+   "t": "2026-12-24T20:34:54Z"
+  },
   "fd72551a-37af-40c1-8592-036e2e505ebb": {
    "sev": 3,
    "t": "2026-12-24T14:57:16Z"
@@ -2046,8 +2045,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-24",
- "last_digest_slot": "2026-12-24T11",
- "last_run": "2026-12-24T17:37:58Z",
+ "last_digest_slot": "2026-12-24T19",
+ "last_run": "2026-12-24T20:34:54Z",
  "scope_version": 3,
  "version": 2
 }
