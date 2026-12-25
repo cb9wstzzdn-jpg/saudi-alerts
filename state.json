@@ -1,5 +1,30 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "GW",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-25 16:02:59",
+   "id": "894db8e3-b564-4848-bf16-a8a17ef3b920",
+   "lat": 26.5,
+   "lng": 56.3,
+   "location_name": "Strait of Hormuz",
+   "severity": 2,
+   "title": "US F-35 Refuels Over Strait of Hormuz"
+  },
+  {
+   "_cc": "IR",
+   "category": "economic",
+   "confidence": 55,
+   "created_at": "2026-12-25 16:41:24",
+   "id": "574fc38a-baee-47fc-be64-e358707fdbf7",
+   "lat": 25,
+   "lng": 58,
+   "location_name": "Gulf of Oman",
+   "severity": 2,
+   "title": "Reported: Kpler: Iran Circumvents US Naval Blockade in Gulf of Oman"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -609,6 +634,10 @@
    "sev": 3,
    "t": "2026-12-22T12:20:13Z"
   },
+  "574fc38a-baee-47fc-be64-e358707fdbf7": {
+   "sev": 2,
+   "t": "2026-12-25T16:48:23Z"
+  },
   "576d0d59-852c-4091-a1bb-2405fcb09416": {
    "sev": 3,
    "t": "2026-12-13T08:06:30Z"
@@ -869,6 +898,10 @@
    "sev": 3,
    "t": "2026-12-20T22:54:10Z"
   },
+  "74f79539-26be-4f5f-ab5c-061b783481e9": {
+   "sev": 3,
+   "t": "2026-12-25T16:48:23Z"
+  },
   "75d94853-d401-47cf-8801-150be464ab6f": {
    "sev": 2,
    "t": "2026-12-17T14:28:28Z"
@@ -1033,6 +1066,10 @@
    "sev": 3,
    "t": "2026-12-12T03:55:58Z"
   },
+  "894db8e3-b564-4848-bf16-a8a17ef3b920": {
+   "sev": 2,
+   "t": "2026-12-25T16:48:23Z"
+  },
   "8a80220f-aaf9-40a7-bb0d-28f1d79cfc8d": {
    "sev": 3,
    "t": "2026-12-23T19:18:33Z"
@@ -1040,6 +1077,10 @@
   "8b1669de-dca1-456d-94b5-e54bb4f12116": {
    "sev": 2,
    "t": "2026-12-19T21:45:21Z"
+  },
+  "8de0841f-34fc-4f05-b38a-6c0ddf3c12d8": {
+   "sev": 3,
+   "t": "2026-12-25T16:48:23Z"
   },
   "8e7948ce-62ef-43cd-bd02-6dd069adf6b0": {
    "sev": 2,
@@ -1368,6 +1409,10 @@
   "ba07ce7c-ebd5-430e-ac27-3f26b8cf1feb": {
    "sev": 3,
    "t": "2026-12-14T23:23:48Z"
+  },
+  "ba9703d9-f8f4-4e3d-90b3-f02e4976a6a6": {
+   "sev": 3,
+   "t": "2026-12-25T16:48:23Z"
   },
   "baa31153-539b-4586-9421-c4a79588dcc1": {
    "sev": 2,
@@ -1978,7 +2023,7 @@
  "initialized": true,
  "last_check_day": "2026-12-25",
  "last_digest_slot": "2026-12-25T11",
- "last_run": "2026-12-25T14:42:35Z",
+ "last_run": "2026-12-25T16:48:23Z",
  "scope_version": 3,
  "version": 2
 }
