@@ -1,18 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "AE",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-25 00:49:14",
-   "id": "ae7ca62d-25ea-4b5c-8980-46fe77bebb5e",
-   "lat": 24.2483,
-   "lng": 54.5477,
-   "location_name": "Al Dhafra, United Arab Emirates",
-   "severity": 2,
-   "title": "US F-35 Returns to Al Dhafra After Hormuz Escort Mission"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -43,8 +30,8 @@
    "t": "2026-12-17T22:54:02Z"
   },
   "032e753d-abf9-48b5-ba70-0dab06586954": {
-   "sev": 2,
-   "t": "2026-12-24T07:19:53Z"
+   "sev": 3,
+   "t": "2026-12-25T07:05:53Z"
   },
   "035998c4-afd6-4ab5-87e6-d3f6583ceab3": {
    "sev": 3,
@@ -489,6 +476,10 @@
   "45e90bf1-4c18-4ae5-b2ee-2aa1d54e84bb": {
    "sev": 3,
    "t": "2026-12-18T19:50:37Z"
+  },
+  "462fa296-69bf-484c-9fd3-eca3f63755e6": {
+   "sev": 3,
+   "t": "2026-12-25T07:05:53Z"
   },
   "466c5233-3824-4b3d-a45a-897e8e7a0051": {
    "sev": 2,
@@ -1978,8 +1969,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-25",
- "last_digest_slot": "2026-12-24T19",
- "last_run": "2026-12-25T02:37:24Z",
+ "last_digest_slot": "2026-12-25T03",
+ "last_run": "2026-12-25T07:05:53Z",
  "scope_version": 3,
  "version": 2
 }
