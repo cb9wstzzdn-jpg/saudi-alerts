@@ -1,5 +1,30 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "GW",
+   "category": "political",
+   "confidence": 30,
+   "created_at": "2026-12-25 22:25:35",
+   "id": "3e47916e-f4bf-42f5-ae5e-a1e685e9d1e9",
+   "lat": 26.5,
+   "lng": 51.5,
+   "location_name": "Persian Gulf",
+   "severity": 2,
+   "title": "Iran Threatens US AI Infrastructure in Gulf if War Resumes"
+  },
+  {
+   "_cc": "AE",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2026-12-25 23:01:58",
+   "id": "d2118d89-a233-4c2f-aade-fdd2411ac8ab",
+   "lat": 23.42,
+   "lng": 53.85,
+   "location_name": "United Arab Emirates",
+   "severity": 2,
+   "title": "UAE Expresses Solidarity With Kuwait After Drone Attacks"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -436,6 +461,10 @@
   "3dcabf7a-03e1-4ca8-850b-28ad13bd32ce": {
    "sev": 2,
    "t": "2026-12-21T01:49:39Z"
+  },
+  "3e47916e-f4bf-42f5-ae5e-a1e685e9d1e9": {
+   "sev": 2,
+   "t": "2026-12-26T00:14:53Z"
   },
   "3ed133b1-d0b4-4529-957f-077c4e1c653b": {
    "sev": 3,
@@ -956,6 +985,10 @@
   "8016d2dc-a918-4226-af29-78783c04bc1e": {
    "sev": 3,
    "t": "2026-12-19T21:45:21Z"
+  },
+  "81318778-58bd-400b-b871-767f927b4756": {
+   "sev": 3,
+   "t": "2026-12-26T00:14:53Z"
   },
   "813229db-2f85-4724-99bc-ba1220fd4e5b": {
    "sev": 3,
@@ -1605,6 +1638,10 @@
    "sev": 3,
    "t": "2026-12-12T19:24:24Z"
   },
+  "d2118d89-a233-4c2f-aade-fdd2411ac8ab": {
+   "sev": 2,
+   "t": "2026-12-26T00:14:53Z"
+  },
   "d297de1b-006e-48e7-9a51-28dd6dec8b57": {
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
@@ -2000,9 +2037,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-25",
+ "last_check_day": "2026-12-26",
  "last_digest_slot": "2026-12-25T19",
- "last_run": "2026-12-25T21:41:59Z",
+ "last_run": "2026-12-26T00:14:53Z",
  "scope_version": 3,
  "version": 2
 }
