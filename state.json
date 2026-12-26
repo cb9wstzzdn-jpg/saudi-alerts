@@ -1,5 +1,18 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "KW",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2026-12-26 13:48:32",
+   "id": "34b0550c-d813-450f-9d28-4a9af9e532eb",
+   "lat": 29.31,
+   "lng": 47.48,
+   "location_name": "Kuwait",
+   "severity": 1,
+   "title": "Kuwait Army Officer Dies of Heart Attack"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -364,6 +377,10 @@
   "3419ea5c-3f54-4096-a6b5-9ed056357b6e": {
    "sev": 3,
    "t": "2026-12-19T14:21:35Z"
+  },
+  "34b0550c-d813-450f-9d28-4a9af9e532eb": {
+   "sev": 1,
+   "t": "2026-12-26T14:38:41Z"
   },
   "34d2b4ba-7e66-4be1-b36d-5ebc0cd015ba": {
    "sev": 2,
@@ -2002,7 +2019,7 @@
  "initialized": true,
  "last_check_day": "2026-12-26",
  "last_digest_slot": "2026-12-26T11",
- "last_run": "2026-12-26T13:27:21Z",
+ "last_run": "2026-12-26T14:38:41Z",
  "scope_version": 3,
  "version": 2
 }
