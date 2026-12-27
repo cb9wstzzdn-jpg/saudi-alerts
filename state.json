@@ -1,66 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-26 19:54:14",
-   "id": "1201c25c-1d92-4771-8237-53f7184ee8a9",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran Likely to Retaliate Against Israel for Beirut Strike"
-  },
-  {
-   "_cc": "BH",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-26 21:10:19",
-   "id": "47282ecf-0d03-4843-910e-8f42d4e66d6f",
-   "lat": 26,
-   "lng": 50.6,
-   "location_name": "Al Sakhir Air Base, Bahrain",
-   "severity": 1,
-   "title": "UAE-Chartered Cargo Plane Flies From Bahrain to Egypt's Ras el Hikma"
-  },
-  {
-   "_cc": "YE",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-26 21:16:37",
-   "id": "1b1bd9c2-7118-426c-8107-2eecff86bfa1",
-   "lat": 15.7,
-   "lng": 43.6,
-   "location_name": "Hajjah Governorate, Yemen",
-   "severity": 2,
-   "title": "Houthis Claim Downing of Saudi MQ-27 Drone Over Hajjah"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-26 23:02:53",
-   "id": "7462da40-970c-4d0b-8850-8037098879a8",
-   "lat": 23.89,
-   "lng": 45.08,
-   "location_name": "Saudi Arabia",
-   "severity": 2,
-   "title": "USAF E-3 Sentry AWACS Active Over Saudi Arabia"
-  },
-  {
-   "_cc": "SA",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-27 00:41:31",
-   "id": "d555ccc5-bd03-4558-b417-876aaf0f159e",
-   "lat": 23.89,
-   "lng": 45.08,
-   "location_name": "Saudi Arabia",
-   "severity": 1,
-   "title": "Hamas Official Criticizes Saudi Arabia Over Mecca Claims"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -157,6 +96,10 @@
   "0dea5cf2-585a-49ed-bd78-f9cb4cc79a9e": {
    "sev": 2,
    "t": "2026-12-15T16:59:57Z"
+  },
+  "0e260422-eb89-4cc0-8d54-36e05c315ddd": {
+   "sev": 1,
+   "t": "2026-12-27T07:43:46Z"
   },
   "108ab441-0805-42fa-88f5-c765ec284c68": {
    "sev": 3,
@@ -341,6 +284,10 @@
   "28b1b894-cba6-4680-8ab3-ebdb1bc2265f": {
    "sev": 2,
    "t": "2026-12-23T19:18:33Z"
+  },
+  "28ba641f-813a-417a-ad31-10b11d54a10e": {
+   "sev": 3,
+   "t": "2026-12-27T07:43:46Z"
   },
   "28fbaaf2-cdb2-4411-88c2-7246d4a4a3fb": {
    "sev": 3,
@@ -1598,6 +1545,10 @@
    "sev": 2,
    "t": "2026-12-22T23:56:14Z"
   },
+  "d11de404-f901-41a3-93ce-a09c6b7ffcef": {
+   "sev": 2,
+   "t": "2026-12-27T07:43:46Z"
+  },
   "d150ca92-f285-4424-bbad-495a73ee4acd": {
    "sev": 2,
    "t": "2026-12-17T19:15:58Z"
@@ -2010,8 +1961,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-27",
- "last_digest_slot": "2026-12-26T19",
- "last_run": "2026-12-27T01:59:35Z",
+ "last_digest_slot": "2026-12-27T03",
+ "last_run": "2026-12-27T07:43:46Z",
  "scope_version": 3,
  "version": 2
 }
