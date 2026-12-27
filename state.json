@@ -35,6 +35,30 @@
    "location_name": "Hajjah Governorate, Yemen",
    "severity": 2,
    "title": "Houthis Claim Downing of Saudi MQ-27 Drone Over Hajjah"
+  },
+  {
+   "_cc": "SA",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-26 23:02:53",
+   "id": "7462da40-970c-4d0b-8850-8037098879a8",
+   "lat": 23.89,
+   "lng": 45.08,
+   "location_name": "Saudi Arabia",
+   "severity": 2,
+   "title": "USAF E-3 Sentry AWACS Active Over Saudi Arabia"
+  },
+  {
+   "_cc": "SA",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2026-12-27 00:41:31",
+   "id": "d555ccc5-bd03-4558-b417-876aaf0f159e",
+   "lat": 23.89,
+   "lng": 45.08,
+   "location_name": "Saudi Arabia",
+   "severity": 1,
+   "title": "Hamas Official Criticizes Saudi Arabia Over Mecca Claims"
   }
  ],
  "events": {
@@ -694,6 +718,10 @@
    "sev": 2,
    "t": "2026-12-18T19:50:37Z"
   },
+  "5f88d73e-a4b4-4bda-8c02-1e7b64c41f34": {
+   "sev": 3,
+   "t": "2026-12-27T01:27:08Z"
+  },
   "60d30492-59f6-44b4-8cef-448b27433ebd": {
    "sev": 3,
    "t": "2026-12-13T23:44:26Z"
@@ -882,6 +910,10 @@
    "sev": 2,
    "t": "2026-12-21T17:49:24Z"
   },
+  "7462da40-970c-4d0b-8850-8037098879a8": {
+   "sev": 2,
+   "t": "2026-12-27T01:27:08Z"
+  },
   "74d72b6b-9f73-4e27-80c1-8f68567eb0c8": {
    "sev": 3,
    "t": "2026-12-20T22:54:10Z"
@@ -993,6 +1025,10 @@
   "83a0bdc8-3e43-4f9b-ab04-982340b71a0d": {
    "sev": 3,
    "t": "2026-12-19T08:36:27Z"
+  },
+  "83a63eca-1abe-4a23-8fa1-e1a3e249f7a7": {
+   "sev": 3,
+   "t": "2026-12-27T01:27:08Z"
   },
   "84bf8682-3f31-4f09-b18b-897cbe31e034": {
    "sev": 3,
@@ -1610,6 +1646,10 @@
    "sev": 2,
    "t": "2026-12-16T22:38:37Z"
   },
+  "d555ccc5-bd03-4558-b417-876aaf0f159e": {
+   "sev": 1,
+   "t": "2026-12-27T01:27:08Z"
+  },
   "d5dec48c-6627-4a9a-b7f3-0d8226798c90": {
    "sev": 2,
    "t": "2026-12-19T18:38:24Z"
@@ -1989,9 +2029,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-26",
+ "last_check_day": "2026-12-27",
  "last_digest_slot": "2026-12-26T19",
- "last_run": "2026-12-26T22:45:55Z",
+ "last_run": "2026-12-27T01:27:08Z",
  "scope_version": 3,
  "version": 2
 }
