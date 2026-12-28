@@ -1,42 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "GW",
-   "category": "political",
-   "confidence": 45,
-   "created_at": "2026-12-27 20:46:01",
-   "id": "ec7e8f28-c746-4209-ad27-8b805bf1e5f0",
-   "lat": 26.5,
-   "lng": 51.5,
-   "location_name": "Persian Gulf",
-   "severity": 2,
-   "title": "Trump Warns Iran on Dangerous Path in Gulf"
-  },
-  {
-   "_cc": "SA",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2026-12-27 23:27:56",
-   "id": "1005238a-cab6-447d-be0b-43d58d5717eb",
-   "lat": 23.89,
-   "lng": 45.08,
-   "location_name": "Saudi Arabia",
-   "severity": 2,
-   "title": "Saudi Spokesperson Denies Reports of Yemeni Strike on Presidential Palace"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2026-12-28 01:36:52",
-   "id": "9dc8481e-c20a-4860-ae32-a0c1e73e23de",
-   "lat": 26.8,
-   "lng": 55.9,
-   "location_name": "Qeshm Island, Iran",
-   "severity": 2,
-   "title": "Iranian Army Intercepts Two US Drones Over Qeshm Island"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -2034,8 +1997,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2026-12-28",
- "last_digest_slot": "2026-12-27T19",
- "last_run": "2026-12-28T02:46:23Z",
+ "last_digest_slot": "2026-12-28T03",
+ "last_run": "2026-12-28T03:27:41Z",
  "scope_version": 3,
  "version": 2
 }
