@@ -47,6 +47,18 @@
    "location_name": "Sanaa, Yemen",
    "severity": 2,
    "title": "Reported: Unverified Image Shows Houthi Missile Base in Sanaa"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 45,
+   "created_at": "2026-12-30 01:04:10",
+   "id": "ccff8641-1b57-4384-bdd0-04eb24b99dab",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Iran Adviser Urges Cuba to Strike Back at US"
   }
  ],
  "events": {
@@ -1546,6 +1558,10 @@
    "sev": 3,
    "t": "2026-12-28T02:46:23Z"
   },
+  "ccff8641-1b57-4384-bdd0-04eb24b99dab": {
+   "sev": 2,
+   "t": "2026-12-30T01:40:23Z"
+  },
   "cd5ffd62-7bc9-458d-9c7f-21c20f80a390": {
    "sev": 3,
    "t": "2026-12-18T15:16:30Z"
@@ -1995,7 +2011,7 @@
  "initialized": true,
  "last_check_day": "2026-12-30",
  "last_digest_slot": "2026-12-29T19",
- "last_run": "2026-12-30T00:49:32Z",
+ "last_run": "2026-12-30T01:40:23Z",
  "scope_version": 3,
  "version": 2
 }
