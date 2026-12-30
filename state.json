@@ -11,6 +11,42 @@
    "location_name": "Ras Al Khaimah, United Arab Emirates",
    "severity": 1,
    "title": "Ras Al Khaimah Deploys 1,600 Security Staff for New Year"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-29 21:30:20",
+   "id": "274a6316-625a-4ee5-8c5c-5be4f6b2bbc3",
+   "lat": 35.694,
+   "lng": 51.422,
+   "location_name": "Tehran, Iran",
+   "severity": 2,
+   "title": "Blast Sounds Reported in Tehran, Possible Air Defense Activity"
+  },
+  {
+   "_cc": "GW",
+   "category": "political",
+   "confidence": 30,
+   "created_at": "2026-12-29 23:49:29",
+   "id": "91ae785f-fa3a-490c-b094-c16134da1238",
+   "lat": 26.5,
+   "lng": 56.3,
+   "location_name": "Strait of Hormuz",
+   "severity": 2,
+   "title": "Iran Warns Seoul Over Naval Expansion Near Strait of Hormuz"
+  },
+  {
+   "_cc": "YE",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2026-12-30 00:05:52",
+   "id": "581d253b-d0cd-473e-96e0-eb090a7ebc8e",
+   "lat": 15.355,
+   "lng": 44.206,
+   "location_name": "Sanaa, Yemen",
+   "severity": 2,
+   "title": "Reported: Unverified Image Shows Houthi Missile Base in Sanaa"
   }
  ],
  "events": {
@@ -210,6 +246,10 @@
    "sev": 3,
    "t": "2026-12-25T00:41:50Z"
   },
+  "1a61b188-9a8d-4758-97c1-46889242f092": {
+   "sev": 3,
+   "t": "2026-12-30T00:49:32Z"
+  },
   "1b1bd9c2-7118-426c-8107-2eecff86bfa1": {
    "sev": 2,
    "t": "2026-12-26T22:06:47Z"
@@ -262,6 +302,10 @@
    "sev": 3,
    "t": "2026-12-25T20:16:30Z"
   },
+  "247bbdcf-159b-4e10-97bb-7f400deb011c": {
+   "sev": 3,
+   "t": "2026-12-30T00:49:32Z"
+  },
   "25130af3-a49b-4603-9b93-1306ace26c8c": {
    "sev": 2,
    "t": "2026-12-29T11:45:18Z"
@@ -285,6 +329,10 @@
   "2722d6dc-3ec3-4588-9a0b-4c8b2dacab83": {
    "sev": 1,
    "t": "2026-12-21T19:32:16Z"
+  },
+  "274a6316-625a-4ee5-8c5c-5be4f6b2bbc3": {
+   "sev": 2,
+   "t": "2026-12-30T00:49:32Z"
   },
   "27716148-2c47-4157-b479-ee4a07698b17": {
    "sev": 2,
@@ -617,6 +665,10 @@
   "5818e6c5-9a08-49b8-854d-0d7dd341a85e": {
    "sev": 2,
    "t": "2026-12-21T07:58:44Z"
+  },
+  "581d253b-d0cd-473e-96e0-eb090a7ebc8e": {
+   "sev": 2,
+   "t": "2026-12-30T00:49:32Z"
   },
   "58859f28-6943-4118-b85d-0b8d6b4c06ae": {
    "sev": 2,
@@ -1057,6 +1109,10 @@
   "914ac047-e664-45c8-8668-4bf783893eda": {
    "sev": 2,
    "t": "2026-12-27T19:17:47Z"
+  },
+  "91ae785f-fa3a-490c-b094-c16134da1238": {
+   "sev": 2,
+   "t": "2026-12-30T00:49:32Z"
   },
   "91d420cc-7f3a-4a4c-9f4d-8f4dbf5f13fb": {
    "sev": 3,
@@ -1937,9 +1993,9 @@
  },
  "fail_count": 0,
  "initialized": true,
- "last_check_day": "2026-12-29",
+ "last_check_day": "2026-12-30",
  "last_digest_slot": "2026-12-29T19",
- "last_run": "2026-12-29T20:42:57Z",
+ "last_run": "2026-12-30T00:49:32Z",
  "scope_version": 3,
  "version": 2
 }
