@@ -1,5 +1,18 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "YE",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2026-12-30 16:03:27",
+   "id": "647980c0-0ee3-4014-abe5-241c98494f65",
+   "lat": 16.94,
+   "lng": 43.764,
+   "location_name": "Saada, Yemen",
+   "severity": 2,
+   "title": "Houthis Claim Downing Drone Over Saada, Yemen"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -513,6 +526,10 @@
    "sev": 2,
    "t": "2026-12-24T03:44:36Z"
   },
+  "4b5335ba-fe1e-412c-abaf-8c29f2094fe0": {
+   "sev": 3,
+   "t": "2026-12-30T16:35:45Z"
+  },
   "4b56333e-1c5e-431c-a59f-7c75a9d4852f": {
    "sev": 3,
    "t": "2026-12-25T09:30:19Z"
@@ -708,6 +725,10 @@
   "63cf79f7-eda9-4faa-916b-73a608896f20": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
+  },
+  "647980c0-0ee3-4014-abe5-241c98494f65": {
+   "sev": 2,
+   "t": "2026-12-30T16:35:45Z"
   },
   "64835a46-50f6-4f4b-8db8-f5c6fd2a13bc": {
    "sev": 3,
@@ -1080,6 +1101,10 @@
   "92bc0a2f-7a76-4fbd-aa44-1d066c64389a": {
    "sev": 3,
    "t": "2026-12-26T01:49:17Z"
+  },
+  "92d918dc-fcc9-4822-a3ae-d2c22ec2141f": {
+   "sev": 3,
+   "t": "2026-12-30T16:35:45Z"
   },
   "93d62474-455f-4bd5-afd7-897e8d98a4f2": {
    "sev": 3,
@@ -1994,7 +2019,7 @@
  "initialized": true,
  "last_check_day": "2026-12-30",
  "last_digest_slot": "2026-12-30T11",
- "last_run": "2026-12-30T15:34:27Z",
+ "last_run": "2026-12-30T16:35:45Z",
  "scope_version": 3,
  "version": 2
 }
