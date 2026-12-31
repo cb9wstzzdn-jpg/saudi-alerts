@@ -1363,8 +1363,8 @@
    "t": "2026-12-29T20:42:57Z"
   },
   "a87b40df-e603-479e-a669-8e15fc0e0f5f": {
-   "sev": 1,
-   "t": "2026-12-30T07:25:01Z"
+   "sev": 2,
+   "t": "2026-12-31T02:58:43Z"
   },
   "a8ccb1b5-6ac5-4bcf-89dc-1e76c779cf02": {
    "sev": 3,
@@ -2127,7 +2127,7 @@
  "initialized": true,
  "last_check_day": "2026-12-31",
  "last_digest_slot": "2026-12-30T19",
- "last_run": "2026-12-31T01:59:28Z",
+ "last_run": "2026-12-31T02:58:43Z",
  "scope_version": 3,
  "version": 2
 }
