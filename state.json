@@ -1,150 +1,5 @@
 {
- "digest_queue": [
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 11:38:52",
-   "id": "4beb040f-7ced-4a1f-b72c-ef2e65bbff95",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran on High Alert: Officials Shelter in Bunkers"
-  },
-  {
-   "_cc": "SA",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2027-01-01 13:00:47",
-   "id": "ea0c897e-7d7e-46d3-a97c-397a3d10c0c7",
-   "lat": 21.49,
-   "lng": 39.186,
-   "location_name": "Jeddah, Saudi Arabia",
-   "severity": 2,
-   "title": "Satellite Imagery Shows Damage at Jeddah Power Plant After Dec. 27 Attack"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 55,
-   "created_at": "2027-01-01 13:43:39",
-   "id": "d643fac9-ad43-4192-960b-b09faa094f76",
-   "lat": 19,
-   "lng": 64,
-   "location_name": "Arabian Sea",
-   "severity": 2,
-   "title": "US Carrier Group Operates in Arabian Sea Amid Iran Blockade"
-  },
-  {
-   "_cc": "YE",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2027-01-01 13:51:24",
-   "id": "1256440e-dd4d-4ab4-a964-13fe8db0d0b2",
-   "lat": 15.55,
-   "lng": 48.52,
-   "location_name": "Yemen",
-   "severity": 2,
-   "title": "Ansarallah Releases New FPV Drone Attack Footage"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 14:31:06",
-   "id": "2932da44-2f93-4b00-861a-a54292979c85",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Nancy Mace Says Iran Bombings Are “Just the Beginning”"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 55,
-   "created_at": "2027-01-01 15:39:50",
-   "id": "f0097b75-8244-4812-b70c-452b61ec6701",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Iran Deploys 650 IRGC Battalions Nationwide Ahead of Unrest Anniversary"
-  },
-  {
-   "_cc": "AE",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 16:28:46",
-   "id": "665695b2-e274-481d-97fb-a527506af3ee",
-   "lat": 24.451,
-   "lng": 54.397,
-   "location_name": "Abu Dhabi, United Arab Emirates",
-   "severity": 2,
-   "title": "Kushner Hails First Year Without Gaza Rockets Into Israel"
-  },
-  {
-   "_cc": "IR",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2027-01-01 17:19:37",
-   "id": "4b625144-b9b4-4994-b82c-28d20c89bc66",
-   "lat": 19,
-   "lng": 64,
-   "location_name": "Arabian Sea",
-   "severity": 2,
-   "title": "US Navy Reports 323 Vessels Redirected Under Iran Blockade in 2026"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 17:45:46",
-   "id": "73e65ed1-311c-46cc-917b-9245020118dc",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Trump Considers New Military Strikes on Iran"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 18:21:37",
-   "id": "0361e05c-048b-465d-b699-c6571020ec19",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Analyst Warns of Possible Resumption of Attacks on Iran"
-  },
-  {
-   "_cc": "YE",
-   "category": "conflict",
-   "confidence": 15,
-   "created_at": "2027-01-01 18:25:14",
-   "id": "539e0480-c102-4845-9f3b-9e7b432c781a",
-   "lat": 15.7,
-   "lng": 43.6,
-   "location_name": "Hajjah Governorate, Yemen",
-   "severity": 2,
-   "title": "Ansarallah Shoots Down Turkish Karayel Drone Over Hajjah"
-  },
-  {
-   "_cc": "IR",
-   "category": "political",
-   "confidence": 15,
-   "created_at": "2027-01-01 18:30:14",
-   "id": "d3a0a058-f225-4539-bab7-1b7c0c0bed06",
-   "lat": 32.43,
-   "lng": 53.69,
-   "location_name": "Iran",
-   "severity": 2,
-   "title": "Israel Expected to Join US Strikes on Iran if Trump Approves"
-  }
- ],
+ "digest_queue": [],
  "events": {
   "006e5633-a14d-4c8f-8fcd-6273924c531b": {
    "sev": 2,
@@ -206,6 +61,10 @@
    "sev": 3,
    "t": "2026-12-31T01:59:28Z"
   },
+  "080d4ae2-514d-411d-bdf9-0ce8d2fb293f": {
+   "sev": 3,
+   "t": "2027-01-01T20:27:32Z"
+  },
   "08204b42-c139-4bd5-acae-fb9d13da9944": {
    "sev": 3,
    "t": "2026-12-24T00:56:48Z"
@@ -233,6 +92,10 @@
   "09e2c2c4-8382-4cda-976e-be201bdac48f": {
    "sev": 2,
    "t": "2026-12-31T17:21:49Z"
+  },
+  "0a1df207-dd12-465b-82da-0c30d385e943": {
+   "sev": 2,
+   "t": "2027-01-01T20:27:32Z"
   },
   "0a39ad78-7484-4773-bf9c-58ca9c053ff2": {
    "sev": 2,
@@ -309,10 +172,6 @@
   "133a2753-7850-44c2-a711-8d4e9afe0784": {
    "sev": 2,
    "t": "2026-12-24T17:37:58Z"
-  },
-  "13aaed62-5a57-4afe-854a-96bf3d8c477e": {
-   "sev": 2,
-   "t": "2026-12-18T19:50:37Z"
   },
   "144b117a-df5a-4f3a-8963-0551e8cdcd0b": {
    "sev": 2,
@@ -430,10 +289,6 @@
    "sev": 1,
    "t": "2026-12-19T18:38:24Z"
   },
-  "267d7e85-1b01-40c4-bb30-6cc13228767d": {
-   "sev": 2,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "26b6de02-c407-45e7-a556-9b3e6e1ce320": {
    "sev": 3,
    "t": "2026-12-28T21:05:31Z"
@@ -473,10 +328,6 @@
   "28ba641f-813a-417a-ad31-10b11d54a10e": {
    "sev": 3,
    "t": "2026-12-27T07:43:46Z"
-  },
-  "28fbaaf2-cdb2-4411-88c2-7246d4a4a3fb": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
   },
   "2932da44-2f93-4b00-861a-a54292979c85": {
    "sev": 2,
@@ -525,6 +376,10 @@
   "3159377b-53c4-4b8a-aa34-47ee3c6336cc": {
    "sev": 2,
    "t": "2026-12-31T23:30:09Z"
+  },
+  "32781236-b097-4929-adaf-83b5cb3a9eae": {
+   "sev": 1,
+   "t": "2027-01-01T20:27:32Z"
   },
   "3318890b-c629-4ecd-9634-4470511af052": {
    "sev": 2,
@@ -626,10 +481,6 @@
    "sev": 2,
    "t": "2026-12-26T00:14:53Z"
   },
-  "3ee9b7ee-f0a5-4ebd-9864-47f233e5c572": {
-   "sev": 1,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "422d53b3-45d7-441a-bf7b-021604c70bd4": {
    "sev": 2,
    "t": "2026-12-19T18:38:24Z"
@@ -645,10 +496,6 @@
   "45b72e19-468e-4fdf-8221-3cfe0ddc46ab": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
-  },
-  "45e90bf1-4c18-4ae5-b2ee-2aa1d54e84bb": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
   },
   "45ef89e5-91bb-4156-9828-1bd13ca1daa8": {
    "sev": 3,
@@ -734,6 +581,10 @@
    "sev": 2,
    "t": "2026-12-28T21:05:31Z"
   },
+  "4b78b25d-60af-44e7-90b9-779b2c6d8bc3": {
+   "sev": 3,
+   "t": "2027-01-01T20:27:32Z"
+  },
   "4b886038-0804-4354-9759-0075490f6ca1": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
@@ -750,10 +601,6 @@
    "sev": 1,
    "t": "2026-12-31T17:21:49Z"
   },
-  "4cd0dac4-b53f-476b-8292-fbeace4f7fae": {
-   "sev": 2,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "4d0e0205-eab9-4eb4-a48e-991670bbbbd7": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
@@ -761,10 +608,6 @@
   "4dbf6229-efb4-4530-ba28-2bfcd12a6964": {
    "sev": 3,
    "t": "2026-12-31T23:30:09Z"
-  },
-  "4dcb8e98-2df5-4bdf-998b-7f30ce811452": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
   },
   "4e098286-d790-4641-a877-f98abdcf33be": {
    "sev": 2,
@@ -913,10 +756,6 @@
   "5f467b9f-8e78-43d6-88ad-d88018c69580": {
    "sev": 2,
    "t": "2026-12-21T23:50:49Z"
-  },
-  "5f7fc6a0-5255-4352-9db5-a3e7261b23d0": {
-   "sev": 2,
-   "t": "2026-12-18T19:50:37Z"
   },
   "5f88d73e-a4b4-4bda-8c02-1e7b64c41f34": {
    "sev": 3,
@@ -1134,10 +973,6 @@
    "sev": 3,
    "t": "2026-12-19T08:10:44Z"
   },
-  "7b0c8a75-7af8-414c-a036-8ce9f37fb3e3": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "7b1ee852-8814-4f65-9842-835dec187e09": {
    "sev": 3,
    "t": "2026-12-30T08:41:22Z"
@@ -1185,10 +1020,6 @@
   "813229db-2f85-4724-99bc-ba1220fd4e5b": {
    "sev": 3,
    "t": "2026-12-18T23:11:43Z"
-  },
-  "824e05bb-e76c-47ad-b2aa-5c67003f88d0": {
-   "sev": 2,
-   "t": "2026-12-18T19:59:35Z"
   },
   "82c52149-bec7-4064-bea4-960962f27525": {
    "sev": 1,
@@ -1546,10 +1377,6 @@
    "sev": 2,
    "t": "2026-12-25T02:37:24Z"
   },
-  "aec86332-36fe-4e8c-b242-9b79172e340d": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "af69479d-d181-480f-a6ab-e7bbac93b8f7": {
    "sev": 2,
    "t": "2026-12-23T12:37:34Z"
@@ -1706,10 +1533,6 @@
    "sev": 2,
    "t": "2026-12-30T21:38:57Z"
   },
-  "c2ba3daf-c659-47cc-a249-a395a6bbd570": {
-   "sev": 2,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "c2d49d39-e544-482d-893d-6db07fc45178": {
    "sev": 3,
    "t": "2026-12-20T22:54:10Z"
@@ -1770,10 +1593,6 @@
    "sev": 3,
    "t": "2026-12-25T21:41:59Z"
   },
-  "cc2c946e-560c-4201-b3cf-ab2b057c30e6": {
-   "sev": 3,
-   "t": "2026-12-18T19:59:35Z"
-  },
   "cc2f3f21-043e-4067-9e6a-0a6f089538da": {
    "sev": 3,
    "t": "2026-12-28T02:46:23Z"
@@ -1793,10 +1612,6 @@
   "ced76ccf-390d-4aab-bede-d493df69657c": {
    "sev": 2,
    "t": "2026-12-30T21:38:57Z"
-  },
-  "cee37023-b616-4336-b9a8-1a1a5fa5cba7": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
   },
   "cf144862-014c-4a25-aa0b-786c0b04b9ac": {
    "sev": 3,
@@ -2022,10 +1837,6 @@
    "sev": 3,
    "t": "2026-12-30T15:34:27Z"
   },
-  "e4959aa3-f8a8-4ac2-b33f-9e5097a0bd20": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "e4aef76b-b8a2-44aa-b5c8-0a8b30ebd676": {
    "sev": 3,
    "t": "2026-12-24T10:58:03Z"
@@ -2206,10 +2017,6 @@
    "sev": 2,
    "t": "2026-12-27T14:52:09Z"
   },
-  "f9b679d0-282a-4b2e-be45-31e602f2c379": {
-   "sev": 3,
-   "t": "2026-12-18T19:50:37Z"
-  },
   "f9d88aa6-f4c4-451e-8ae8-f92e6986b520": {
    "sev": 3,
    "t": "2026-12-31T23:30:09Z"
@@ -2274,8 +2081,8 @@
  "fail_count": 0,
  "initialized": true,
  "last_check_day": "2027-01-01",
- "last_digest_slot": "2027-01-01T11",
- "last_run": "2027-01-01T18:59:54Z",
+ "last_digest_slot": "2027-01-01T19",
+ "last_run": "2027-01-01T20:27:32Z",
  "scope_version": 3,
  "version": 2
 }
