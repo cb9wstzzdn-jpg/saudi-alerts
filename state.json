@@ -1,5 +1,18 @@
 {
- "digest_queue": [],
+ "digest_queue": [
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2027-01-01 11:38:52",
+   "id": "4beb040f-7ced-4a1f-b72c-ef2e65bbff95",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Iran on High Alert: Officials Shelter in Bunkers"
+  }
+ ],
  "events": {
   "0060080e-7e28-47ff-a80e-3e254def9738": {
    "sev": 2,
@@ -580,6 +593,10 @@
   "4b886038-0804-4354-9759-0075490f6ca1": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
+  },
+  "4beb040f-7ced-4a1f-b72c-ef2e65bbff95": {
+   "sev": 2,
+   "t": "2027-01-01T12:34:05Z"
   },
   "4c168fb4-f193-4bc3-bafa-093a88c5b9f7": {
    "sev": 1,
@@ -2110,7 +2127,7 @@
  "initialized": true,
  "last_check_day": "2027-01-01",
  "last_digest_slot": "2027-01-01T11",
- "last_run": "2027-01-01T11:29:35Z",
+ "last_run": "2027-01-01T12:34:05Z",
  "scope_version": 3,
  "version": 2
 }
