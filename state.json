@@ -262,7 +262,7 @@
    "lng": 53.85,
    "location_name": "United Arab Emirates",
    "severity": 2,
-   "title": "US Embassy Warns Americans Against Travel to UAE"
+   "title": "US State Department Issues Level 4 Travel Advisory for UAE"
   },
   {
    "_cc": "IR",
@@ -359,6 +359,126 @@
    "location_name": "Iran",
    "severity": 1,
    "title": "IRGC Commander Seen With Iran's Supreme Leader"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2027-01-02 00:36:54",
+   "id": "71ad4ca3-deda-4ed4-8f89-6bbdfb0614ff",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "Saudi Crown Prince Tried to Dissuade Trump From Attacking Iran"
+  },
+  {
+   "_cc": "AE",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2027-01-02 00:37:58",
+   "id": "982f0507-ecea-4143-acfc-27205ff8ce11",
+   "lat": 25.077,
+   "lng": 55.309,
+   "location_name": "Dubai, United Arab Emirates",
+   "severity": 2,
+   "title": "All Clear Issued in Dubai"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 45,
+   "created_at": "2027-01-02 00:48:36",
+   "id": "48d9c0ef-b937-4549-a9aa-325eadbf4995",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "US Avoids Energy Targets in Iran Strikes"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2027-01-02 00:51:53",
+   "id": "5ceb2055-f117-443e-b0a4-06c4161d1902",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "IRGC Claims Heavy Missile and Drone Attacks on Israel"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2027-01-02 00:52:06",
+   "id": "24811774-08b4-4fc0-b2a6-5b1db0443076",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 1,
+   "title": "IRGC Warns Iran's Enemies Face Bottomless Pit"
+  },
+  {
+   "_cc": "BH",
+   "category": "conflict",
+   "confidence": 45,
+   "created_at": "2027-01-02 00:57:52",
+   "id": "9704f145-dbdd-4b0f-aed4-0fd7a9a05389",
+   "lat": 26.2,
+   "lng": 50.6,
+   "location_name": "Northern Bahrain",
+   "severity": 2,
+   "title": "Air Defenses Activated in Northern Bahrain"
+  },
+  {
+   "_cc": "BH",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2027-01-02 01:03:21",
+   "id": "a7df974e-4235-4a69-b14f-b1ef36a26cb3",
+   "lat": 26.07,
+   "lng": 50.56,
+   "location_name": "Bahrain",
+   "severity": 2,
+   "title": "US Raises Bahrain Travel Advisory to Level 4"
+  },
+  {
+   "_cc": "GW",
+   "category": "political",
+   "confidence": 55,
+   "created_at": "2027-01-02 01:09:04",
+   "id": "b88a9bcc-d8c6-45f1-959d-cc555b4765ab",
+   "lat": 26.5,
+   "lng": 56.3,
+   "location_name": "Strait of Hormuz",
+   "severity": 2,
+   "title": "UKMTO Warns of Possible Disruption Amid Hormuz Military Activity"
+  },
+  {
+   "_cc": "IR",
+   "category": "political",
+   "confidence": 15,
+   "created_at": "2027-01-02 01:14:14",
+   "id": "164f6695-e50c-4252-8f3b-534871185ca7",
+   "lat": 32.43,
+   "lng": 53.69,
+   "location_name": "Iran",
+   "severity": 2,
+   "title": "CNN: US Operation in Iran Expected to Be Wide-Ranging"
+  },
+  {
+   "_cc": "IR",
+   "category": "conflict",
+   "confidence": 15,
+   "created_at": "2027-01-02 01:19:06",
+   "id": "da1d3850-a917-4354-911f-f920059c666a",
+   "lat": 34.314,
+   "lng": 47.065,
+   "location_name": "Kermanshah, Iran",
+   "severity": 2,
+   "title": "Projectile Shot Down Near Kermanshah, Iran"
   }
  ],
  "events": {
@@ -405,6 +525,10 @@
   "040a69c1-432e-4c25-aea9-e2028bd5428a": {
    "sev": 3,
    "t": "2026-12-21T23:50:49Z"
+  },
+  "04669dae-0259-421c-86dc-151fa11346f7": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "05047e18-864f-4fed-8769-ff1bfe0f1e60": {
    "sev": 2,
@@ -526,6 +650,10 @@
    "sev": 2,
    "t": "2026-12-30T08:41:22Z"
   },
+  "11e40cde-e486-4e73-a8a0-94172d4cbdfc": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "11f6f2b2-45fd-49b9-9e74-26a33bf9c2e3": {
    "sev": 2,
    "t": "2026-12-26T18:19:07Z"
@@ -537,6 +665,10 @@
   "120841c0-6eac-4768-bf0d-5e160253a0b1": {
    "sev": 2,
    "t": "2026-12-22T23:56:14Z"
+  },
+  "121d1e01-f6a3-48f5-adfa-4a9d416f2e03": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "1256440e-dd4d-4ab4-a964-13fe8db0d0b2": {
    "sev": 2,
@@ -562,9 +694,21 @@
    "sev": 1,
    "t": "2026-12-20T19:46:51Z"
   },
+  "15f4102c-7c55-4607-9cd7-06901028e61c": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
+  "164f6695-e50c-4252-8f3b-534871185ca7": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "1662d7c2-c69f-4a82-9ba3-119a956a76de": {
    "sev": 2,
    "t": "2026-12-22T15:48:11Z"
+  },
+  "16af00e9-aa49-4c07-8175-a37b0f3262d7": {
+   "sev": 4,
+   "t": "2027-01-02T01:30:00Z"
   },
   "1757a926-7b5d-4ea3-b00f-725d934c6579": {
    "sev": 3,
@@ -610,6 +754,10 @@
    "sev": 2,
    "t": "2026-12-28T21:05:31Z"
   },
+  "1c23f519-d8a6-43d9-81bc-781278da94af": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "1c2af5c3-edea-48ac-8a2d-594007a6eb16": {
    "sev": 3,
    "t": "2027-01-02T00:36:28Z"
@@ -650,6 +798,10 @@
    "sev": 3,
    "t": "2026-12-22T21:05:53Z"
   },
+  "2059e5bb-376d-41e2-841b-2a7d4010f823": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "20c25efd-7b18-40e7-a39d-24eed62ac747": {
    "sev": 2,
    "t": "2026-12-31T22:44:47Z"
@@ -689,6 +841,10 @@
   "247bbdcf-159b-4e10-97bb-7f400deb011c": {
    "sev": 3,
    "t": "2026-12-30T00:49:32Z"
+  },
+  "24811774-08b4-4fc0-b2a6-5b1db0443076": {
+   "sev": 1,
+   "t": "2027-01-02T01:30:00Z"
   },
   "25130af3-a49b-4603-9b93-1306ace26c8c": {
    "sev": 2,
@@ -746,6 +902,10 @@
    "sev": 2,
    "t": "2026-12-21T23:50:49Z"
   },
+  "288c0b6c-3bf7-4550-88bc-137ec79ffc09": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "28b1b894-cba6-4680-8ab3-ebdb1bc2265f": {
    "sev": 2,
    "t": "2026-12-23T19:18:33Z"
@@ -765,6 +925,10 @@
   "2b23bd38-b5f5-442e-b126-c95985517c56": {
    "sev": 2,
    "t": "2026-12-21T23:50:49Z"
+  },
+  "2b393664-1548-4c4b-b57f-0189794ac120": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "2bf49e88-dc80-4989-be4e-90f58ce7e713": {
    "sev": 4,
@@ -834,6 +998,10 @@
    "sev": 2,
    "t": "2026-12-19T21:45:21Z"
   },
+  "33dc20f3-c7a0-4589-abab-8212f15369dd": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "340a8c3e-4d0f-4ebb-bb94-537ec545cbb2": {
    "sev": 2,
    "t": "2026-12-27T19:17:47Z"
@@ -873,6 +1041,10 @@
   "374a6f74-ce1d-4216-8373-4ce8fdd98590": {
    "sev": 2,
    "t": "2027-01-02T00:36:28Z"
+  },
+  "3773b10c-3d96-45c4-9e31-72363bcd0872": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "37f5807d-b07d-4d8e-bfe7-4d943b4a6da4": {
    "sev": 2,
@@ -942,6 +1114,10 @@
    "sev": 2,
    "t": "2026-12-21T01:49:39Z"
   },
+  "3e1afded-5176-4d30-8c61-34f9b2a7d2b3": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "3e47916e-f4bf-42f5-ae5e-a1e685e9d1e9": {
    "sev": 2,
    "t": "2026-12-26T00:14:53Z"
@@ -949,6 +1125,10 @@
   "3fad4784-23fc-4ca7-a800-cbe0063f4bb9": {
    "sev": 2,
    "t": "2027-01-02T00:36:28Z"
+  },
+  "41116ade-179e-41b3-a8fd-94407eb2116d": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "41393d6d-83ac-4258-b99b-f01e709070f4": {
    "sev": 3,
@@ -965,6 +1145,10 @@
   "42ccca84-bc5a-4f4c-8fad-30a16b8be00b": {
    "sev": 3,
    "t": "2027-01-02T00:36:28Z"
+  },
+  "439f0369-a204-4ebe-be41-daa7ff66c328": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "4497852b-31e7-4861-914d-6185efaa9aed": {
    "sev": 3,
@@ -1014,9 +1198,17 @@
    "sev": 2,
    "t": "2026-12-30T21:38:57Z"
   },
+  "48d9c0ef-b937-4549-a9aa-325eadbf4995": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "494c6468-3031-44ff-b91b-af70829a742c": {
    "sev": 3,
    "t": "2026-12-29T03:38:55Z"
+  },
+  "496567f1-277a-40e9-ab71-7336ba0471ba": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "4990c9ff-076c-42a3-ba0c-6b5a816216b9": {
    "sev": 3,
@@ -1129,6 +1321,14 @@
   "5031168e-7262-4f3c-ae72-5a56e233c289": {
    "sev": 2,
    "t": "2026-12-30T15:34:27Z"
+  },
+  "514aea47-a98b-4588-8b24-c67b964bcac2": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
+  "515855b5-0378-404b-a3d5-44b747ee6d45": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "519a4cc7-c2ee-4f98-8759-18b8aba8443d": {
    "sev": 2,
@@ -1250,6 +1450,10 @@
    "sev": 3,
    "t": "2026-12-22T15:48:11Z"
   },
+  "5ceb2055-f117-443e-b0a4-06c4161d1902": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "5e2d3869-a2ac-4e83-95b1-656964c21c62": {
    "sev": 2,
    "t": "2026-12-31T22:44:47Z"
@@ -1274,9 +1478,17 @@
    "sev": 3,
    "t": "2026-12-27T01:27:08Z"
   },
+  "604cc9de-4a49-490b-a2e2-2bcb6cbb8fe1": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "60d606ee-1cda-413b-915e-9bcd1c2bbb52": {
    "sev": 3,
    "t": "2027-01-02T00:36:28Z"
+  },
+  "61120883-6caf-4115-a8ea-83107959c688": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "6116a806-3ceb-4dad-9333-107fecc8904e": {
    "sev": 3,
@@ -1350,6 +1562,10 @@
    "sev": 2,
    "t": "2026-12-22T19:30:15Z"
   },
+  "69c7c857-8ca4-4d64-b702-5690a7c4497f": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "6ab1b611-5152-4bf7-a8c0-c253d041c100": {
    "sev": 2,
    "t": "2027-01-02T00:36:28Z"
@@ -1418,6 +1634,10 @@
    "sev": 1,
    "t": "2026-12-19T18:38:24Z"
   },
+  "706ff852-f1f7-4ac0-9488-af9f1bed0e97": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "70a23b19-853e-4aff-a6ba-707bb17dfee1": {
    "sev": 3,
    "t": "2026-12-31T09:17:04Z"
@@ -1430,9 +1650,17 @@
    "sev": 3,
    "t": "2026-12-31T01:59:28Z"
   },
+  "71ad4ca3-deda-4ed4-8f89-6bbdfb0614ff": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "7222178a-e77c-43d5-bd61-daab87f1e03e": {
    "sev": 2,
    "t": "2026-12-23T12:37:34Z"
+  },
+  "72274676-c8f8-4b83-ba0a-ec12a2e6d7e5": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "734c3e60-d076-47c8-8837-44960e64fa51": {
    "sev": 4,
@@ -1465,6 +1693,10 @@
   "74d72b6b-9f73-4e27-80c1-8f68567eb0c8": {
    "sev": 3,
    "t": "2026-12-20T22:54:10Z"
+  },
+  "74dbeca8-c271-4ad7-b636-4281ed99f6c6": {
+   "sev": 4,
+   "t": "2027-01-02T01:30:00Z"
   },
   "74f79539-26be-4f5f-ab5c-061b783481e9": {
    "sev": 3,
@@ -1806,6 +2038,10 @@
    "sev": 3,
    "t": "2026-12-24T07:19:53Z"
   },
+  "9704f145-dbdd-4b0f-aed4-0fd7a9a05389": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "9727dd6c-f93a-4785-ade8-f7ae570836a3": {
    "sev": 2,
    "t": "2026-12-21T09:37:21Z"
@@ -1817,6 +2053,14 @@
   "9771ab6a-0b6d-4f48-b20b-4a632033db21": {
    "sev": 2,
    "t": "2026-12-29T11:45:18Z"
+  },
+  "979ddf07-0882-4742-a4b6-bd668a93af45": {
+   "sev": 4,
+   "t": "2027-01-02T01:30:00Z"
+  },
+  "982f0507-ecea-4143-acfc-27205ff8ce11": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
   },
   "98451f57-b250-42d5-b428-1e071681177b": {
    "sev": 3,
@@ -2002,6 +2246,14 @@
    "sev": 3,
    "t": "2027-01-01T18:59:54Z"
   },
+  "a7df974e-4235-4a69-b14f-b1ef36a26cb3": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
+  "a7ec1c19-8731-467a-bd38-b5a55eddaa5b": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "a816537a-f8a9-41b7-941a-897e6d21bd78": {
    "sev": 3,
    "t": "2026-12-29T20:42:57Z"
@@ -2045,6 +2297,10 @@
   "acb197fe-595a-46bb-8c66-764a93272894": {
    "sev": 3,
    "t": "2026-12-26T13:27:21Z"
+  },
+  "ad9777c4-8e05-469d-b39d-22a76b47ce6f": {
+   "sev": 4,
+   "t": "2027-01-02T01:30:00Z"
   },
   "ae3e1b4e-23ae-4dee-aeb4-0d64e67c7a83": {
    "sev": 3,
@@ -2149,6 +2405,10 @@
   "b8807d08-8563-472e-b1e4-fdabea2d6bce": {
    "sev": 3,
    "t": "2026-12-19T21:45:21Z"
+  },
+  "b88a9bcc-d8c6-45f1-959d-cc555b4765ab": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
   },
   "b8c621d0-f0de-47d9-8684-3935e6d248e8": {
    "sev": 3,
@@ -2494,6 +2754,10 @@
    "sev": 3,
    "t": "2026-12-28T21:05:31Z"
   },
+  "da1d3850-a917-4354-911f-f920059c666a": {
+   "sev": 2,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "da31ed3b-3e6c-416c-bae4-e4ad1c1b3ad3": {
    "sev": 3,
    "t": "2026-12-25T00:41:50Z"
@@ -2533,6 +2797,10 @@
   "dca38a12-d32b-4499-9f41-a458940d35ce": {
    "sev": 3,
    "t": "2027-01-01T18:59:54Z"
+  },
+  "dcb0100e-2e76-4d13-9e21-fc576ada37b0": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "dcd2af21-6074-48b7-95a1-88da5164e4bf": {
    "sev": 3,
@@ -2597,6 +2865,10 @@
   "df6c69ce-6395-4b21-a6a8-bd034afe3a60": {
    "sev": 3,
    "t": "2027-01-02T00:36:28Z"
+  },
+  "df798064-e615-459f-af11-8a86e0ed21b8": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
   },
   "dfa3ced4-bb58-4158-bf84-033a4e6a539e": {
    "sev": 3,
@@ -2770,6 +3042,10 @@
    "sev": 2,
    "t": "2026-12-22T15:48:11Z"
   },
+  "eee67fad-8471-4888-9ce9-cb39fae960b7": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "ef74ddea-35c8-4bc0-b89f-538123ad408b": {
    "sev": 1,
    "t": "2026-12-30T21:38:57Z"
@@ -2922,6 +3198,14 @@
    "sev": 4,
    "t": "2027-01-02T00:36:28Z"
   },
+  "fa8381db-b71a-4ebe-b8fb-fafe822a91c8": {
+   "sev": 4,
+   "t": "2027-01-02T01:30:00Z"
+  },
+  "fab2c0bf-2555-46a4-b1d8-1fdaa7d51e4d": {
+   "sev": 3,
+   "t": "2027-01-02T01:30:00Z"
+  },
   "fad3e1da-edb8-4972-a6d2-1335bf88f6fa": {
    "sev": 2,
    "t": "2027-01-01T03:19:55Z"
@@ -2987,7 +3271,7 @@
  "initialized": true,
  "last_check_day": "2027-01-02",
  "last_digest_slot": "2027-01-01T19",
- "last_run": "2027-01-02T00:36:28Z",
+ "last_run": "2027-01-02T01:30:00Z",
  "scope_version": 3,
  "version": 2
 }
